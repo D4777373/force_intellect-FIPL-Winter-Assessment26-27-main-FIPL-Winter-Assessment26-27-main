@@ -1,0 +1,41 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Generated search indexes
+index/
+
+# Runtime output
+logs/
+*.log
+outputs/
+private_outputs/
+
+# Operating system metadata
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# Editor configuration
+.vscode/
+.idea/
