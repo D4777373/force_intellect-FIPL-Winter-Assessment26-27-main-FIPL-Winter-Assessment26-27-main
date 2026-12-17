@@ -6,6 +6,7 @@ from jsonschema import ValidationError
 from .knowledge_base import build_index
 from .viewer import view_ticket
 from .batch import predict_file
+from .evaluation import evaluate_file
 
 
 def main():
@@ -158,6 +159,45 @@ def main():
                     "Prediction batch failed. "
                     "Check the input, index and "
                     "output permissions.\n"
+                )
+            )
+
+    if args.command == "evaluate":
+
+        try:
+
+            result, diagnostics = evaluate_file(
+                gold_path=args.gold,
+                output_path=args.out,
+            )
+
+            print("Evaluation completed.")
+
+            print(
+                json.dumps(result, indent=2)
+            )
+
+            print("\nEvaluation diagnostics:")
+
+            print(
+                json.dumps(diagnostics, indent=2)
+            )
+
+            return
+
+        except (
+            OSError,
+            ValueError,
+            ValidationError,
+            KeyError,
+            TypeError
+        ):
+
+            parser.exit(
+                status=1,
+                message=(
+                    "Evaluation failed. "
+                    "Check dataset, index and output.\\n"
                 )
             )
 
