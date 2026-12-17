@@ -1,10 +1,14 @@
 import argparse
 import json
 
+from jsonschema import ValidationError
+
 from .knowledge_base import build_index
+from .viewer import view_ticket
 
 
 def main():
+
     parser = argparse.ArgumentParser(
         description="Secure ERP Support Ticket Assistant"
     )
@@ -65,22 +69,80 @@ def main():
     args = parser.parse_args()
 
     if args.command == "index":
+
         try:
-            metadata = build_index(args.tickets)
 
-            print("Knowledge index built successfully.")
+            metadata = build_index(
+                args.tickets
+            )
 
-            print(json.dumps(
-                metadata,
-                indent=2
-            ))
+            print(
+                "Knowledge index built successfully."
+            )
+
+            print(
+                json.dumps(metadata, indent=2)
+            )
 
             return
 
-        except (OSError, ValueError):
+        except (
+            OSError,
+            ValueError,
+            ValidationError
+        ):
+
             parser.exit(
                 status=1,
-                message="Index build failed. Check the input file.\n"
+                message=(
+                    "Index build failed. "
+                    "Check the input file.\n"
+                )
+            )
+
+    if args.command == "view":
+
+        try:
+
+            result = view_ticket(
+                predictions_path=args.predictions,
+                ticket_id=args.ticket_id,
+                role=args.role,
+                user=args.user,
+                assigned_to=args.assigned_to,
+            )
+
+            print(
+                json.dumps(
+                    result,
+                    indent=2,
+                    ensure_ascii=False
+                )
+            )
+
+            return
+
+        except LookupError:
+
+            parser.exit(
+                status=1,
+                message="Ticket prediction not found.\n"
+            )
+
+        except (
+            OSError,
+            ValueError,
+            ValidationError,
+            KeyError,
+            TypeError
+        ):
+
+            parser.exit(
+                status=1,
+                message=(
+                    "Unable to display prediction. "
+                    "Check the input file.\n"
+                )
             )
 
     parser.exit(
