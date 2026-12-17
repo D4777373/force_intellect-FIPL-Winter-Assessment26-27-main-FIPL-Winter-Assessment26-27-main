@@ -5,6 +5,7 @@ from jsonschema import ValidationError
 
 from .knowledge_base import build_index
 from .viewer import view_ticket
+from .batch import predict_file
 
 
 def main():
@@ -33,24 +34,45 @@ def main():
         help="Analyse incoming support tickets"
     )
 
-    predict.add_argument("--input", required=True)
-    predict.add_argument("--output", required=True)
+    predict.add_argument(
+        "--input",
+        required=True
+    )
+
+    predict.add_argument(
+        "--output",
+        required=True
+    )
 
     evaluate = commands.add_parser(
         "evaluate",
         help="Calculate official evaluation metrics"
     )
 
-    evaluate.add_argument("--gold", required=True)
-    evaluate.add_argument("--out", required=True)
+    evaluate.add_argument(
+        "--gold",
+        required=True
+    )
+
+    evaluate.add_argument(
+        "--out",
+        required=True
+    )
 
     view = commands.add_parser(
         "view",
         help="Display authorized ticket information"
     )
 
-    view.add_argument("--predictions", required=True)
-    view.add_argument("--ticket-id", required=True)
+    view.add_argument(
+        "--predictions",
+        required=True
+    )
+
+    view.add_argument(
+        "--ticket-id",
+        required=True
+    )
 
     view.add_argument(
         "--role",
@@ -100,6 +122,45 @@ def main():
                 )
             )
 
+    if args.command == "predict":
+
+        try:
+
+            statistics = predict_file(
+                input_path=args.input,
+                output_path=args.output,
+            )
+
+            print(
+                "Prediction batch completed."
+            )
+
+            print(
+                json.dumps(
+                    statistics,
+                    indent=2
+                )
+            )
+
+            return
+
+        except (
+            OSError,
+            ValueError,
+            ValidationError,
+            KeyError,
+            TypeError
+        ):
+
+            parser.exit(
+                status=1,
+                message=(
+                    "Prediction batch failed. "
+                    "Check the input, index and "
+                    "output permissions.\n"
+                )
+            )
+
     if args.command == "view":
 
         try:
@@ -126,7 +187,9 @@ def main():
 
             parser.exit(
                 status=1,
-                message="Ticket prediction not found.\n"
+                message=(
+                    "Ticket prediction not found.\n"
+                )
             )
 
         except (
