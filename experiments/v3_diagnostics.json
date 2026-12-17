@@ -1,0 +1,136 @@
+{
+  "diagnostics": {
+    "clarity_confusion_matrix": {
+      "tp": 2,
+      "fp": 5,
+      "fn": 4,
+      "tn": 9
+    },
+    "technical_confusion_matrix": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 16
+    },
+    "module_accuracy": 0.7,
+    "module_labels_available": 20,
+    "citation_eligible_tickets": 15,
+    "citation_hits": 7,
+    "fallback_predictions": 0,
+    "schema_valid_predictions": 20,
+    "average_latency_ms": 3.7524,
+    "median_latency_ms": 1.8308,
+    "p95_latency_ms": 2.1814,
+    "maximum_latency_ms": 40.9366,
+    "within_15_seconds_pct": 100.0,
+    "latency_target_met": true,
+    "tickets_with_errors": [
+      {
+        "ticket_id": "T-20001",
+        "error_categories": [
+          "clarity"
+        ]
+      },
+      {
+        "ticket_id": "T-20003",
+        "error_categories": [
+          "clarity",
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20004",
+        "error_categories": [
+          "clarity"
+        ]
+      },
+      {
+        "ticket_id": "T-20005",
+        "error_categories": [
+          "clarity",
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20006",
+        "error_categories": [
+          "clarity",
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20007",
+        "error_categories": [
+          "clarity",
+          "module",
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20008",
+        "error_categories": [
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20009",
+        "error_categories": [
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20010",
+        "error_categories": [
+          "clarity",
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20012",
+        "error_categories": [
+          "module",
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20015",
+        "error_categories": [
+          "module",
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20016",
+        "error_categories": [
+          "clarity"
+        ]
+      },
+      {
+        "ticket_id": "T-20017",
+        "error_categories": [
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20019",
+        "error_categories": [
+          "clarity",
+          "module"
+        ]
+      }
+    ],
+    "evaluation_latency_ms": 112.8326
+  },
+  "evidence_stages": {
+    "eligible_tickets": 15,
+    "retrieval_hits": 15,
+    "evidence_hits": 14,
+    "citation_hits": 7,
+    "failure_breakdown": {
+      "correct_citation": 7,
+      "evidence_filter_miss": 1,
+      "clarity_gate": 5,
+      "answer_selection_miss": 2
+    }
+  }
+}
