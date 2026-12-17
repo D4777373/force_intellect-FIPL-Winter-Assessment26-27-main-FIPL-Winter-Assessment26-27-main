@@ -1,0 +1,13 @@
+{
+  "candidate_name": "DIPANJAN",
+  "dataset": "practice_tickets.json",
+  "metrics": {
+    "avg_cost_usd_per_ticket": 0.0,
+    "citation_hit_rate": 0.4,
+    "clarity_f1": 0.1667,
+    "solvability_accuracy": 1.0,
+    "technical_routing_f1": 0.6667
+  },
+  "n_tickets": 20,
+  "schema_version": "1.0"
+}
