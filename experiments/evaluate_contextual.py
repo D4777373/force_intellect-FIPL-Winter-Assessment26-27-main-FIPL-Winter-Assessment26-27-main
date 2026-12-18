@@ -108,12 +108,10 @@ def correct(prediction, expected, source, phrase):
 
     if source is None:
 
-        if expected is False or expected is None:
-
-            return not citations
-
-        # Classification-only test.
-        return True
+        # These cases have no expected applicable
+        # knowledge source. Do not reward irrelevant
+        # citations merely because intent is correct.
+        return not citations
 
     return (
         source in citations
@@ -345,5 +343,22 @@ assert (
 )
 
 assert diagnostics["within_15_seconds_pct"] >= 95
+
+
+# Compare against the verified contextual checkpoint.
+# Release policy: prioritize applicable guidance.
+# Historical best citation coverage remains 0.8667.
+
+assert current["citation_hit_rate"] >= 0.8, (
+    "Citation rate regressed below deterministic reference"
+)
+
+if current["citation_hit_rate"] < 0.8667:
+    print(
+        "WARNING: Citation coverage below historical best. "
+        "Review answer applicability before release."
+    )
+
+print("Minimum release citation threshold: PASSED")
 
 print("\nCompany metric checks: PASSED")

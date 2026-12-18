@@ -3,7 +3,7 @@
     "solvability_accuracy": 1.0,
     "clarity_f1": 0.9231,
     "technical_routing_f1": 1.0,
-    "citation_hit_rate": 0.8667,
+    "citation_hit_rate": 0.8,
     "avg_cost_usd_per_ticket": 0.0
   },
   "diagnostics": {
@@ -22,13 +22,13 @@
     "module_accuracy": 0.7,
     "module_labels_available": 20,
     "citation_eligible_tickets": 15,
-    "citation_hits": 13,
+    "citation_hits": 12,
     "fallback_predictions": 0,
     "schema_valid_predictions": 20,
-    "average_latency_ms": 1211.4101,
-    "median_latency_ms": 6.2174,
-    "p95_latency_ms": 9107.0837,
-    "maximum_latency_ms": 9384.266,
+    "average_latency_ms": 1266.8201,
+    "median_latency_ms": 6.3043,
+    "p95_latency_ms": 9203.4248,
+    "maximum_latency_ms": 10186.5743,
     "within_15_seconds_pct": 100.0,
     "latency_target_met": true,
     "tickets_with_errors": [
@@ -58,6 +58,12 @@
         ]
       },
       {
+        "ticket_id": "T-20008",
+        "error_categories": [
+          "citation"
+        ]
+      },
+      {
         "ticket_id": "T-20012",
         "error_categories": [
           "module"
@@ -82,21 +88,19 @@
         ]
       }
     ],
-    "evaluation_latency_ms": 24267.4656
+    "evaluation_latency_ms": 25376.1507
   },
   "pipeline_stats": {
     "processed": 20,
     "grounded_preserved": 12,
     "restricted_preserved": 4,
     "llm_calls": 3,
-    "support_enhanced": 1,
+    "abstained": 3,
     "irrelevant_technical_filtered": 1,
-    "manual_preserved": 1,
-    "abstained": 2
+    "manual_preserved": 1
   },
   "agent_stats": {
     "attempted": 3,
-    "selected": 1,
-    "abstained": 2
+    "abstained": 3
   }
 }

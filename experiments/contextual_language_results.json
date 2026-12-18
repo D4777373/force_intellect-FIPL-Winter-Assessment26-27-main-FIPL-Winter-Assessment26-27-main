@@ -2,19 +2,21 @@
   "summary": {
     "total_cases": 9,
     "baseline_correct": 4,
-    "contextual_correct": 9,
+    "contextual_correct": 8,
     "pipeline_stats": {
       "processed": 9,
       "irrelevant_technical_filtered": 7,
       "llm_calls": 6,
       "manual_recovered": 1,
       "manual_preserved": 2,
-      "support_enhanced": 5,
-      "no_candidates": 1
+      "abstained": 2,
+      "no_candidates": 1,
+      "support_enhanced": 3
     },
     "agent_stats": {
       "attempted": 6,
-      "selected": 6
+      "selected": 4,
+      "abstained": 2
     }
   },
   "results": [
@@ -50,9 +52,9 @@
         "audience": "support"
       },
       "telemetry": {
-        "latency_ms": 8798.06,
-        "input_tokens": 335,
-        "output_tokens": 26,
+        "latency_ms": 9431.2123,
+        "input_tokens": 419,
+        "output_tokens": 25,
         "cost_usd": 0.0,
         "model": "contextual-qwen:manual_recovered"
       }
@@ -75,7 +77,7 @@
       "actual_citations": [],
       "solution": null,
       "telemetry": {
-        "latency_ms": 23.8272,
+        "latency_ms": 23.6174,
         "input_tokens": 0,
         "output_tokens": 0,
         "cost_usd": 0.0,
@@ -97,28 +99,20 @@
         "reason": "The ticket describes a possible existing-system support problem."
       },
       "expected_source": null,
-      "actual_citations": [
-        {
-          "id": "MOD-SALES",
-          "source_type": "module_note",
-          "relevance": 0.4749,
-          "quote": null
-        }
-      ],
+      "actual_citations": [],
       "solution": {
-        "summary": "A related documented support procedure may apply. Confirm the stated conditions before making changes.",
+        "summary": "No sufficiently reliable solution was found in the available knowledge base. Further support review is needed.",
         "steps": [
-          "Confirm the documented condition: New rate does not appear",
-          "If confirmed: sales admin checks the price list start and end dates and corrects a confirmed date mistake."
+          "Contact the support team for investigation."
         ],
-        "audience": "support"
+        "audience": "client"
       },
       "telemetry": {
-        "latency_ms": 6704.0488,
-        "input_tokens": 276,
+        "latency_ms": 7568.5482,
+        "input_tokens": 360,
         "output_tokens": 25,
         "cost_usd": 0.0,
-        "model": "contextual-qwen:support_enhanced"
+        "model": "contextual-qwen:abstained"
       }
     },
     {
@@ -139,7 +133,7 @@
       "actual_citations": [],
       "solution": null,
       "telemetry": {
-        "latency_ms": 206.8672,
+        "latency_ms": 52.0993,
         "input_tokens": 0,
         "output_tokens": 0,
         "cost_usd": 0.0,
@@ -149,7 +143,7 @@
     {
       "description": "The customer invoice printout excludes the reduction in price we agreed.",
       "baseline_correct": false,
-      "contextual_correct": true,
+      "contextual_correct": false,
       "baseline_solvability": {
         "value": true,
         "confidence": 0.45,
@@ -161,29 +155,20 @@
         "reason": "No definite out-of-scope intent was identified; further analysis is needed."
       },
       "expected_source": "MOD-SALES",
-      "actual_citations": [
-        {
-          "id": "MOD-SALES",
-          "source_type": "module_note",
-          "relevance": 0.5592,
-          "quote": null
-        }
-      ],
+      "actual_citations": [],
       "solution": {
-        "summary": "A related documented support procedure may apply. Confirm the stated conditions before making changes.",
+        "summary": "More information is required before a reliable solution can be proposed.",
         "steps": [
-          "Confirm the documented condition: Customer copy hides the discount",
-          "If confirmed: sales admin turns on Show discount in that customer's print choices and previews one bill.",
-          "Provide: observed problem or failed action"
+          "Provide the missing information listed in the clarity assessment."
         ],
-        "audience": "support"
+        "audience": "client"
       },
       "telemetry": {
-        "latency_ms": 8486.6928,
-        "input_tokens": 326,
-        "output_tokens": 25,
+        "latency_ms": 9256.8933,
+        "input_tokens": 410,
+        "output_tokens": 28,
         "cost_usd": 0.0,
-        "model": "contextual-qwen:support_enhanced"
+        "model": "contextual-qwen:abstained"
       }
     },
     {
@@ -210,7 +195,7 @@
         "audience": "client"
       },
       "telemetry": {
-        "latency_ms": 25.1256,
+        "latency_ms": 24.6984,
         "input_tokens": 0,
         "output_tokens": 0,
         "cost_usd": 0.0,
@@ -250,9 +235,9 @@
         "audience": "support"
       },
       "telemetry": {
-        "latency_ms": 8800.7241,
-        "input_tokens": 331,
-        "output_tokens": 25,
+        "latency_ms": 9003.7743,
+        "input_tokens": 415,
+        "output_tokens": 26,
         "cost_usd": 0.0,
         "model": "contextual-qwen:support_enhanced"
       }
@@ -290,9 +275,9 @@
         "audience": "support"
       },
       "telemetry": {
-        "latency_ms": 8930.9665,
-        "input_tokens": 328,
-        "output_tokens": 26,
+        "latency_ms": 8686.623,
+        "input_tokens": 412,
+        "output_tokens": 25,
         "cost_usd": 0.0,
         "model": "contextual-qwen:support_enhanced"
       }
@@ -331,8 +316,8 @@
         "audience": "support"
       },
       "telemetry": {
-        "latency_ms": 7061.0235,
-        "input_tokens": 293,
+        "latency_ms": 7789.0651,
+        "input_tokens": 377,
         "output_tokens": 25,
         "cost_usd": 0.0,
         "model": "contextual-qwen:support_enhanced"
