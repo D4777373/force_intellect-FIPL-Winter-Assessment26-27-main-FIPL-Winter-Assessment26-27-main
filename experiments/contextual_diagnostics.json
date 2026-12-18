@@ -25,10 +25,10 @@
     "citation_hits": 13,
     "fallback_predictions": 0,
     "schema_valid_predictions": 20,
-    "average_latency_ms": 950.3524,
-    "median_latency_ms": 6.3826,
-    "p95_latency_ms": 9267.8747,
-    "maximum_latency_ms": 9557.5835,
+    "average_latency_ms": 1211.4101,
+    "median_latency_ms": 6.2174,
+    "p95_latency_ms": 9107.0837,
+    "maximum_latency_ms": 9384.266,
     "within_15_seconds_pct": 100.0,
     "latency_target_met": true,
     "tickets_with_errors": [
@@ -82,21 +82,21 @@
         ]
       }
     ],
-    "evaluation_latency_ms": 19043.7988
+    "evaluation_latency_ms": 24267.4656
   },
   "pipeline_stats": {
     "processed": 20,
     "grounded_preserved": 12,
     "restricted_preserved": 4,
-    "llm_calls": 2,
+    "llm_calls": 3,
     "support_enhanced": 1,
-    "technical_candidate_guard": 1,
+    "irrelevant_technical_filtered": 1,
     "manual_preserved": 1,
-    "abstained": 1
+    "abstained": 2
   },
   "agent_stats": {
-    "attempted": 2,
+    "attempted": 3,
     "selected": 1,
-    "abstained": 1
+    "abstained": 2
   }
 }

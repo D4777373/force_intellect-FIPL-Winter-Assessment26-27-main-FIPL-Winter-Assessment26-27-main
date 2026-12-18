@@ -2,42 +2,59 @@
   "summary": {
     "total_cases": 9,
     "baseline_correct": 4,
-    "contextual_correct": 6,
+    "contextual_correct": 9,
     "pipeline_stats": {
       "processed": 9,
-      "technical_candidate_guard": 7,
-      "llm_calls": 2,
-      "support_enhanced": 2
+      "irrelevant_technical_filtered": 7,
+      "llm_calls": 6,
+      "manual_recovered": 1,
+      "manual_preserved": 2,
+      "support_enhanced": 5,
+      "no_candidates": 1
     },
     "agent_stats": {
-      "attempted": 2,
-      "selected": 2
+      "attempted": 6,
+      "selected": 6
     }
   },
   "results": [
     {
       "description": "Our workshop equipment was handed back but the lending record remains overdue.",
       "baseline_correct": false,
-      "contextual_correct": false,
+      "contextual_correct": true,
       "baseline_solvability": {
         "value": false,
         "confidence": 0.85,
         "reason": "The request appears to concern training rather than a standard ERP support problem."
       },
       "contextual_solvability": {
-        "value": false,
-        "confidence": 0.85,
-        "reason": "The request appears to concern training rather than a standard ERP support problem."
+        "value": true,
+        "confidence": 0.45,
+        "reason": "Contextual review identifies a possible existing ERP support procedure. Its applicability requires confirmation."
       },
       "expected_source": "MOD-INVENTORY",
-      "actual_citations": [],
-      "solution": null,
+      "actual_citations": [
+        {
+          "id": "MOD-INVENTORY",
+          "source_type": "module_note",
+          "relevance": 0.6471,
+          "quote": null
+        }
+      ],
+      "solution": {
+        "summary": "A related documented support procedure may apply. Confirm the stated conditions before making changes.",
+        "steps": [
+          "Confirm the documented condition: Tool loan looks overdue although the tool is back",
+          "If confirmed: storekeeper records the actual hand-back after checking the tool is in the cupboard."
+        ],
+        "audience": "support"
+      },
       "telemetry": {
-        "latency_ms": 4.1974,
-        "input_tokens": 0,
-        "output_tokens": 0,
+        "latency_ms": 8798.06,
+        "input_tokens": 335,
+        "output_tokens": 26,
         "cost_usd": 0.0,
-        "model": "contextual-qwen:technical_candidate_guard"
+        "model": "contextual-qwen:manual_recovered"
       }
     },
     {
@@ -58,11 +75,11 @@
       "actual_citations": [],
       "solution": null,
       "telemetry": {
-        "latency_ms": 3.9095,
+        "latency_ms": 23.8272,
         "input_tokens": 0,
         "output_tokens": 0,
         "cost_usd": 0.0,
-        "model": "contextual-qwen:technical_candidate_guard"
+        "model": "contextual-qwen:manual_preserved"
       }
     },
     {
@@ -80,20 +97,28 @@
         "reason": "The ticket describes a possible existing-system support problem."
       },
       "expected_source": null,
-      "actual_citations": [],
+      "actual_citations": [
+        {
+          "id": "MOD-SALES",
+          "source_type": "module_note",
+          "relevance": 0.4749,
+          "quote": null
+        }
+      ],
       "solution": {
-        "summary": "No sufficiently reliable solution was found in the available knowledge base. Further support review is needed.",
+        "summary": "A related documented support procedure may apply. Confirm the stated conditions before making changes.",
         "steps": [
-          "Contact the support team for investigation."
+          "Confirm the documented condition: New rate does not appear",
+          "If confirmed: sales admin checks the price list start and end dates and corrects a confirmed date mistake."
         ],
-        "audience": "client"
+        "audience": "support"
       },
       "telemetry": {
-        "latency_ms": 4.5313,
-        "input_tokens": 0,
-        "output_tokens": 0,
+        "latency_ms": 6704.0488,
+        "input_tokens": 276,
+        "output_tokens": 25,
         "cost_usd": 0.0,
-        "model": "contextual-qwen:technical_candidate_guard"
+        "model": "contextual-qwen:support_enhanced"
       }
     },
     {
@@ -114,11 +139,11 @@
       "actual_citations": [],
       "solution": null,
       "telemetry": {
-        "latency_ms": 3.9544,
+        "latency_ms": 206.8672,
         "input_tokens": 0,
         "output_tokens": 0,
         "cost_usd": 0.0,
-        "model": "contextual-qwen:technical_candidate_guard"
+        "model": "contextual-qwen:manual_preserved"
       }
     },
     {
@@ -154,7 +179,7 @@
         "audience": "support"
       },
       "telemetry": {
-        "latency_ms": 9446.753,
+        "latency_ms": 8486.6928,
         "input_tokens": 326,
         "output_tokens": 25,
         "cost_usd": 0.0,
@@ -185,17 +210,17 @@
         "audience": "client"
       },
       "telemetry": {
-        "latency_ms": 4.8864,
+        "latency_ms": 25.1256,
         "input_tokens": 0,
         "output_tokens": 0,
         "cost_usd": 0.0,
-        "model": "contextual-qwen:technical_candidate_guard"
+        "model": "contextual-qwen:no_candidates"
       }
     },
     {
       "description": "The remarks disappear from the right edge of the printed expense voucher.",
       "baseline_correct": false,
-      "contextual_correct": false,
+      "contextual_correct": true,
       "baseline_solvability": {
         "value": true,
         "confidence": 0.45,
@@ -207,20 +232,29 @@
         "reason": "No definite out-of-scope intent was identified; further analysis is needed."
       },
       "expected_source": "MOD-FINANCE",
-      "actual_citations": [],
+      "actual_citations": [
+        {
+          "id": "MOD-FINANCE",
+          "source_type": "module_note",
+          "relevance": 0.4845,
+          "quote": null
+        }
+      ],
       "solution": {
-        "summary": "More information is required before a reliable solution can be proposed.",
+        "summary": "A related documented support procedure may apply. Confirm the stated conditions before making changes.",
         "steps": [
-          "Provide the missing information listed in the clarity assessment."
+          "Confirm the documented condition: Petty cash voucher preview cuts off the reason",
+          "If confirmed: choose the wide voucher layout and preview again; keep the saved reason as entered.",
+          "Provide: observed problem or failed action"
         ],
-        "audience": "client"
+        "audience": "support"
       },
       "telemetry": {
-        "latency_ms": 4.5202,
-        "input_tokens": 0,
-        "output_tokens": 0,
+        "latency_ms": 8800.7241,
+        "input_tokens": 331,
+        "output_tokens": 25,
         "cost_usd": 0.0,
-        "model": "contextual-qwen:technical_candidate_guard"
+        "model": "contextual-qwen:support_enhanced"
       }
     },
     {
@@ -256,7 +290,7 @@
         "audience": "support"
       },
       "telemetry": {
-        "latency_ms": 9045.3929,
+        "latency_ms": 8930.9665,
         "input_tokens": 328,
         "output_tokens": 26,
         "cost_usd": 0.0,
@@ -266,7 +300,7 @@
     {
       "description": "Comparing supplier prices is misleading because their carton quantities differ.",
       "baseline_correct": false,
-      "contextual_correct": false,
+      "contextual_correct": true,
       "baseline_solvability": {
         "value": true,
         "confidence": 0.45,
@@ -278,20 +312,30 @@
         "reason": "No definite out-of-scope intent was identified; further analysis is needed."
       },
       "expected_source": "MOD-PROCUREMENT",
-      "actual_citations": [],
+      "actual_citations": [
+        {
+          "id": "MOD-PROCUREMENT",
+          "source_type": "module_note",
+          "relevance": 0.5904,
+          "quote": null
+        }
+      ],
       "solution": {
-        "summary": "More information is required before a reliable solution can be proposed.",
+        "summary": "A related documented support procedure may apply. Confirm the stated conditions before making changes.",
         "steps": [
-          "Provide the missing information listed in the clarity assessment."
+          "Confirm the documented condition: Quote comparison mixes different pack sizes",
+          "If confirmed: show each supplier's quoted pack beside its price before the buyer compares; don't pick a winner from the smallest number alone.",
+          "Provide: action being attempted",
+          "Provide: observed problem or error message"
         ],
-        "audience": "client"
+        "audience": "support"
       },
       "telemetry": {
-        "latency_ms": 4.8591,
-        "input_tokens": 0,
-        "output_tokens": 0,
+        "latency_ms": 7061.0235,
+        "input_tokens": 293,
+        "output_tokens": 25,
         "cost_usd": 0.0,
-        "model": "contextual-qwen:technical_candidate_guard"
+        "model": "contextual-qwen:support_enhanced"
       }
     }
   ]

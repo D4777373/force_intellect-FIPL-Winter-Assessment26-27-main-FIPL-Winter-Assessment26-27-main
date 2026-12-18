@@ -156,14 +156,35 @@ class PredictionPipelineContextual:
                 .search_ticket(ticket)
             )
 
-            if any(
-                p.is_technical
-                for p in historical
-            ):
+            # Assess relevance before treating a
+            # historical match as technical evidence.
+            accepted = self.baseline.assessor.select(
+                ticket,
+                historical,
+            )
 
-                status = "technical_candidate_guard"
+            technical_evidence = [
+                result
+                for result in accepted
+                if result.is_technical
+            ]
+
+            if technical_evidence:
+
+                status = "technical_evidence_guard"
 
                 return finish()
+
+            # Irrelevant technical search results
+            # must not block public knowledge review.
+            if any(
+                result.is_technical
+                for result in historical
+            ):
+
+                self.stats[
+                    "irrelevant_technical_filtered"
+                ] += 1
 
             candidates = self.retriever.search(
                 ticket,
@@ -213,13 +234,30 @@ class PredictionPipelineContextual:
 
             if manual:
 
+                accepted_public_modules = {
+                    result.source_id
+                    for result in accepted
+                    if (
+                        not result.is_technical
+                        and result.source_type
+                            == "module_note"
+                    )
+                }
+
                 trusted = [
                     p for p in trusted
                     if (
                         p["semantic_score"] >= 0.50
+
                         or (
                             p["semantic_score"] >= 0.35
                             and p["lexical_score"] >= 0.25
+                        )
+
+                        or (
+                            p["semantic_score"] >= 0.35
+                            and p["source_id"]
+                                in accepted_public_modules
                         )
                     )
                 ]
