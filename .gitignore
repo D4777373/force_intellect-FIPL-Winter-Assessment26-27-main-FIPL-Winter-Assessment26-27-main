@@ -39,3 +39,10 @@ Thumbs.db
 # Editor configuration
 .vscode/
 .idea/
+
+# Local prediction and input files
+/predictions.jsonl
+/my_tickets.jsonl
+/practice_predictions.jsonl
+/security_predictions.jsonl
+/cold_predictions.jsonl
