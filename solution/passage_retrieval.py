@@ -94,6 +94,19 @@ def normalize_terms(text):
 
     text = text.replace("’", "'")
 
+    # Normalize equivalent descriptions of
+    # display and printing symptoms.
+    # These rules apply across all ERP modules.
+
+    text = re.sub(
+        r"\b(?:cuts?\s+off|cutting\s+off|"
+        r"cut-off|truncat(?:e|es|ed|ing|ion)|"
+        r"clipp(?:ed|ing)|clips?)\b",
+        "truncated",
+        text,
+    )
+
+
     text = re.sub(
         r"\bsalary\s+slip\b",
         "payslip",

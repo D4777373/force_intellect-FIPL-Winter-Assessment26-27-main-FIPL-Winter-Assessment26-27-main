@@ -26,10 +26,10 @@
       "citation_hits": 7,
       "fallback_predictions": 0,
       "schema_valid_predictions": 20,
-      "average_latency_ms": 7.0261,
-      "median_latency_ms": 4.8013,
-      "p95_latency_ms": 5.9471,
-      "maximum_latency_ms": 50.3636,
+      "average_latency_ms": 6.9091,
+      "median_latency_ms": 4.5071,
+      "p95_latency_ms": 6.4448,
+      "maximum_latency_ms": 50.0966,
       "within_15_seconds_pct": 100.0,
       "latency_target_met": true,
       "tickets_with_errors": [
@@ -127,7 +127,7 @@
           ]
         }
       ],
-      "evaluation_latency_ms": 192.9256
+      "evaluation_latency_ms": 184.6584
     },
     "pipeline_stats": {
       "processed": 20,
@@ -135,7 +135,7 @@
       "module_guidance_used": 0,
       "fallback": 0
     },
-    "elapsed_seconds": 0.1932
+    "elapsed_seconds": 0.185
   },
   "final_clarity": {
     "official_metrics": {
@@ -164,10 +164,10 @@
       "citation_hits": 6,
       "fallback_predictions": 0,
       "schema_valid_predictions": 20,
-      "average_latency_ms": 5.3317,
-      "median_latency_ms": 4.9945,
-      "p95_latency_ms": 8.0208,
-      "maximum_latency_ms": 10.8997,
+      "average_latency_ms": 5.2467,
+      "median_latency_ms": 5.4571,
+      "p95_latency_ms": 6.3864,
+      "maximum_latency_ms": 6.9038,
       "within_15_seconds_pct": 100.0,
       "latency_target_met": true,
       "tickets_with_errors": [
@@ -248,7 +248,7 @@
           ]
         }
       ],
-      "evaluation_latency_ms": 133.5711
+      "evaluation_latency_ms": 129.8615
     },
     "pipeline_stats": {
       "processed": 20,
@@ -256,7 +256,7 @@
       "module_guidance_used": 0,
       "fallback": 0
     },
-    "elapsed_seconds": 0.134
+    "elapsed_seconds": 0.1303
   },
   "final_citations": {
     "official_metrics": {
@@ -285,10 +285,10 @@
       "citation_hits": 13,
       "fallback_predictions": 0,
       "schema_valid_predictions": 20,
-      "average_latency_ms": 4.8269,
-      "median_latency_ms": 4.6416,
-      "p95_latency_ms": 5.6123,
-      "maximum_latency_ms": 6.1776,
+      "average_latency_ms": 5.2202,
+      "median_latency_ms": 4.6715,
+      "p95_latency_ms": 6.1017,
+      "maximum_latency_ms": 13.3303,
       "within_15_seconds_pct": 100.0,
       "latency_target_met": true,
       "tickets_with_errors": [
@@ -375,7 +375,7 @@
           ]
         }
       ],
-      "evaluation_latency_ms": 121.0159
+      "evaluation_latency_ms": 129.6314
     },
     "pipeline_stats": {
       "processed": 20,
@@ -383,7 +383,7 @@
       "module_guidance_used": 11,
       "fallback": 0
     },
-    "elapsed_seconds": 0.1214
+    "elapsed_seconds": 0.1301
   },
   "final_combined": {
     "official_metrics": {
@@ -412,10 +412,10 @@
       "citation_hits": 12,
       "fallback_predictions": 0,
       "schema_valid_predictions": 20,
-      "average_latency_ms": 5.2578,
-      "median_latency_ms": 5.3096,
-      "p95_latency_ms": 6.5689,
-      "maximum_latency_ms": 6.5748,
+      "average_latency_ms": 5.3153,
+      "median_latency_ms": 4.87,
+      "p95_latency_ms": 7.8052,
+      "maximum_latency_ms": 8.3921,
       "within_15_seconds_pct": 100.0,
       "latency_target_met": true,
       "tickets_with_errors": [
@@ -475,7 +475,7 @@
           ]
         }
       ],
-      "evaluation_latency_ms": 131.7823
+      "evaluation_latency_ms": 151.7669
     },
     "pipeline_stats": {
       "processed": 20,
@@ -483,6 +483,6 @@
       "module_guidance_used": 11,
       "fallback": 0
     },
-    "elapsed_seconds": 0.1322
+    "elapsed_seconds": 0.1524
   }
 }

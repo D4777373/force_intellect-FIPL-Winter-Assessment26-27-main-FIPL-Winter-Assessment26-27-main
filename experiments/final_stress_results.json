@@ -1,0 +1,19 @@
+{
+  "input_tickets": 1000,
+  "output_predictions": 1000,
+  "schema_valid_predictions": 1000,
+  "fallback_predictions": 0,
+  "total_seconds": 5.0124,
+  "average_latency_ms": 4.3698,
+  "median_latency_ms": 4.1157,
+  "p95_latency_ms": 6.2261,
+  "maximum_latency_ms": 52.8163,
+  "tickets_per_second": 199.5055,
+  "within_15_seconds_pct": 100.0,
+  "pipeline_stats": {
+    "processed": 1000,
+    "clarity_changed": 301,
+    "module_guidance_used": 405,
+    "fallback": 0
+  }
+}
