@@ -1,0 +1,102 @@
+{
+  "official_metrics": {
+    "solvability_accuracy": 1.0,
+    "clarity_f1": 0.9231,
+    "technical_routing_f1": 1.0,
+    "citation_hit_rate": 0.8667,
+    "avg_cost_usd_per_ticket": 0.0
+  },
+  "diagnostics": {
+    "clarity_confusion_matrix": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "tn": 13
+    },
+    "technical_confusion_matrix": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 16
+    },
+    "module_accuracy": 0.7,
+    "module_labels_available": 20,
+    "citation_eligible_tickets": 15,
+    "citation_hits": 13,
+    "fallback_predictions": 0,
+    "schema_valid_predictions": 20,
+    "average_latency_ms": 950.3524,
+    "median_latency_ms": 6.3826,
+    "p95_latency_ms": 9267.8747,
+    "maximum_latency_ms": 9557.5835,
+    "within_15_seconds_pct": 100.0,
+    "latency_target_met": true,
+    "tickets_with_errors": [
+      {
+        "ticket_id": "T-20001",
+        "error_categories": [
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20003",
+        "error_categories": [
+          "clarity",
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20005",
+        "error_categories": [
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20007",
+        "error_categories": [
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20012",
+        "error_categories": [
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20015",
+        "error_categories": [
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20017",
+        "error_categories": [
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20019",
+        "error_categories": [
+          "module"
+        ]
+      }
+    ],
+    "evaluation_latency_ms": 19043.7988
+  },
+  "pipeline_stats": {
+    "processed": 20,
+    "grounded_preserved": 12,
+    "restricted_preserved": 4,
+    "llm_calls": 2,
+    "support_enhanced": 1,
+    "technical_candidate_guard": 1,
+    "manual_preserved": 1,
+    "abstained": 1
+  },
+  "agent_stats": {
+    "attempted": 2,
+    "selected": 1,
+    "abstained": 1
+  }
+}

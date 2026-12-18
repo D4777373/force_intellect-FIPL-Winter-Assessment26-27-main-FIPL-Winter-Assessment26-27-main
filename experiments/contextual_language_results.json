@@ -1,0 +1,298 @@
+{
+  "summary": {
+    "total_cases": 9,
+    "baseline_correct": 4,
+    "contextual_correct": 6,
+    "pipeline_stats": {
+      "processed": 9,
+      "technical_candidate_guard": 7,
+      "llm_calls": 2,
+      "support_enhanced": 2
+    },
+    "agent_stats": {
+      "attempted": 2,
+      "selected": 2
+    }
+  },
+  "results": [
+    {
+      "description": "Our workshop equipment was handed back but the lending record remains overdue.",
+      "baseline_correct": false,
+      "contextual_correct": false,
+      "baseline_solvability": {
+        "value": false,
+        "confidence": 0.85,
+        "reason": "The request appears to concern training rather than a standard ERP support problem."
+      },
+      "contextual_solvability": {
+        "value": false,
+        "confidence": 0.85,
+        "reason": "The request appears to concern training rather than a standard ERP support problem."
+      },
+      "expected_source": "MOD-INVENTORY",
+      "actual_citations": [],
+      "solution": null,
+      "telemetry": {
+        "latency_ms": 4.1974,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "model": "contextual-qwen:technical_candidate_guard"
+      }
+    },
+    {
+      "description": "Please arrange a training workshop for warehouse employees.",
+      "baseline_correct": true,
+      "contextual_correct": true,
+      "baseline_solvability": {
+        "value": false,
+        "confidence": 0.85,
+        "reason": "The request appears to concern training rather than a standard ERP support problem."
+      },
+      "contextual_solvability": {
+        "value": false,
+        "confidence": 0.85,
+        "reason": "The request appears to concern training rather than a standard ERP support problem."
+      },
+      "expected_source": null,
+      "actual_citations": [],
+      "solution": null,
+      "telemetry": {
+        "latency_ms": 3.9095,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "model": "contextual-qwen:technical_candidate_guard"
+      }
+    },
+    {
+      "description": "The existing sales dashboard displays incorrect revenue totals.",
+      "baseline_correct": true,
+      "contextual_correct": true,
+      "baseline_solvability": {
+        "value": true,
+        "confidence": 0.8,
+        "reason": "The ticket describes a possible existing-system support problem."
+      },
+      "contextual_solvability": {
+        "value": true,
+        "confidence": 0.8,
+        "reason": "The ticket describes a possible existing-system support problem."
+      },
+      "expected_source": null,
+      "actual_citations": [],
+      "solution": {
+        "summary": "No sufficiently reliable solution was found in the available knowledge base. Further support review is needed.",
+        "steps": [
+          "Contact the support team for investigation."
+        ],
+        "audience": "client"
+      },
+      "telemetry": {
+        "latency_ms": 4.5313,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "model": "contextual-qwen:technical_candidate_guard"
+      }
+    },
+    {
+      "description": "Please build a new dashboard for tracking supplier performance.",
+      "baseline_correct": true,
+      "contextual_correct": true,
+      "baseline_solvability": {
+        "value": false,
+        "confidence": 0.85,
+        "reason": "The request appears to concern new feature rather than a standard ERP support problem."
+      },
+      "contextual_solvability": {
+        "value": false,
+        "confidence": 0.85,
+        "reason": "The request appears to concern new feature rather than a standard ERP support problem."
+      },
+      "expected_source": null,
+      "actual_citations": [],
+      "solution": null,
+      "telemetry": {
+        "latency_ms": 3.9544,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "model": "contextual-qwen:technical_candidate_guard"
+      }
+    },
+    {
+      "description": "The customer invoice printout excludes the reduction in price we agreed.",
+      "baseline_correct": false,
+      "contextual_correct": true,
+      "baseline_solvability": {
+        "value": true,
+        "confidence": 0.45,
+        "reason": "No definite out-of-scope intent was identified; further analysis is needed."
+      },
+      "contextual_solvability": {
+        "value": true,
+        "confidence": 0.45,
+        "reason": "No definite out-of-scope intent was identified; further analysis is needed."
+      },
+      "expected_source": "MOD-SALES",
+      "actual_citations": [
+        {
+          "id": "MOD-SALES",
+          "source_type": "module_note",
+          "relevance": 0.5592,
+          "quote": null
+        }
+      ],
+      "solution": {
+        "summary": "A related documented support procedure may apply. Confirm the stated conditions before making changes.",
+        "steps": [
+          "Confirm the documented condition: Customer copy hides the discount",
+          "If confirmed: sales admin turns on Show discount in that customer's print choices and previews one bill.",
+          "Provide: observed problem or failed action"
+        ],
+        "audience": "support"
+      },
+      "telemetry": {
+        "latency_ms": 9446.753,
+        "input_tokens": 326,
+        "output_tokens": 25,
+        "cost_usd": 0.0,
+        "model": "contextual-qwen:support_enhanced"
+      }
+    },
+    {
+      "description": "The scientific measuring device cannot synchronize with its optical sensor.",
+      "baseline_correct": true,
+      "contextual_correct": true,
+      "baseline_solvability": {
+        "value": true,
+        "confidence": 0.8,
+        "reason": "The ticket describes a possible existing-system support problem."
+      },
+      "contextual_solvability": {
+        "value": true,
+        "confidence": 0.8,
+        "reason": "The ticket describes a possible existing-system support problem."
+      },
+      "expected_source": null,
+      "actual_citations": [],
+      "solution": {
+        "summary": "More information is required before a reliable solution can be proposed.",
+        "steps": [
+          "Provide the missing information listed in the clarity assessment."
+        ],
+        "audience": "client"
+      },
+      "telemetry": {
+        "latency_ms": 4.8864,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "model": "contextual-qwen:technical_candidate_guard"
+      }
+    },
+    {
+      "description": "The remarks disappear from the right edge of the printed expense voucher.",
+      "baseline_correct": false,
+      "contextual_correct": false,
+      "baseline_solvability": {
+        "value": true,
+        "confidence": 0.45,
+        "reason": "No definite out-of-scope intent was identified; further analysis is needed."
+      },
+      "contextual_solvability": {
+        "value": true,
+        "confidence": 0.45,
+        "reason": "No definite out-of-scope intent was identified; further analysis is needed."
+      },
+      "expected_source": "MOD-FINANCE",
+      "actual_citations": [],
+      "solution": {
+        "summary": "More information is required before a reliable solution can be proposed.",
+        "steps": [
+          "Provide the missing information listed in the clarity assessment."
+        ],
+        "audience": "client"
+      },
+      "telemetry": {
+        "latency_ms": 4.5202,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "model": "contextual-qwen:technical_candidate_guard"
+      }
+    },
+    {
+      "description": "Purchase documents are emailed to a vendor employee who has left the company.",
+      "baseline_correct": false,
+      "contextual_correct": true,
+      "baseline_solvability": {
+        "value": true,
+        "confidence": 0.45,
+        "reason": "No definite out-of-scope intent was identified; further analysis is needed."
+      },
+      "contextual_solvability": {
+        "value": true,
+        "confidence": 0.45,
+        "reason": "No definite out-of-scope intent was identified; further analysis is needed."
+      },
+      "expected_source": "MOD-PROCUREMENT",
+      "actual_citations": [
+        {
+          "id": "MOD-PROCUREMENT",
+          "source_type": "module_note",
+          "relevance": 0.4819,
+          "quote": null
+        }
+      ],
+      "solution": {
+        "summary": "A related documented support procedure may apply. Confirm the stated conditions before making changes.",
+        "steps": [
+          "Confirm the documented condition: Order email still goes to a departed supplier contact",
+          "If confirmed: update Order email on the supplier record with the buyer's confirmed address, then resend once.",
+          "Provide: observed problem or failed action"
+        ],
+        "audience": "support"
+      },
+      "telemetry": {
+        "latency_ms": 9045.3929,
+        "input_tokens": 328,
+        "output_tokens": 26,
+        "cost_usd": 0.0,
+        "model": "contextual-qwen:support_enhanced"
+      }
+    },
+    {
+      "description": "Comparing supplier prices is misleading because their carton quantities differ.",
+      "baseline_correct": false,
+      "contextual_correct": false,
+      "baseline_solvability": {
+        "value": true,
+        "confidence": 0.45,
+        "reason": "No definite out-of-scope intent was identified; further analysis is needed."
+      },
+      "contextual_solvability": {
+        "value": true,
+        "confidence": 0.45,
+        "reason": "No definite out-of-scope intent was identified; further analysis is needed."
+      },
+      "expected_source": "MOD-PROCUREMENT",
+      "actual_citations": [],
+      "solution": {
+        "summary": "More information is required before a reliable solution can be proposed.",
+        "steps": [
+          "Provide the missing information listed in the clarity assessment."
+        ],
+        "audience": "client"
+      },
+      "telemetry": {
+        "latency_ms": 4.8591,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "model": "contextual-qwen:technical_candidate_guard"
+      }
+    }
+  ]
+}
