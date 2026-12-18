@@ -1,5 +1,6 @@
 import argparse
 import json
+import sys
 
 from jsonschema import ValidationError
 
@@ -7,6 +8,7 @@ from .knowledge_base import build_index
 from .viewer import view_ticket
 from .batch import predict_file
 from .evaluation import evaluate_file
+from .production import create_pipeline
 
 
 def main():
@@ -17,62 +19,78 @@ def main():
 
     commands = parser.add_subparsers(
         dest="command",
-        required=True
+        required=True,
     )
+
+    # ----------------------------------------
+    # INDEX COMMAND
+    # ----------------------------------------
 
     index = commands.add_parser(
         "index",
-        help="Build the knowledge-base index"
+        help="Build the knowledge-base index",
     )
 
     index.add_argument(
         "--tickets",
-        required=True
+        required=True,
     )
+
+    # ----------------------------------------
+    # PREDICT COMMAND
+    # ----------------------------------------
 
     predict = commands.add_parser(
         "predict",
-        help="Analyse incoming support tickets"
+        help="Analyse incoming support tickets",
     )
 
     predict.add_argument(
         "--input",
-        required=True
+        required=True,
     )
 
     predict.add_argument(
         "--output",
-        required=True
+        required=True,
     )
+
+    # ----------------------------------------
+    # EVALUATE COMMAND
+    # ----------------------------------------
 
     evaluate = commands.add_parser(
         "evaluate",
-        help="Calculate official evaluation metrics"
+        help="Calculate official evaluation metrics",
     )
 
     evaluate.add_argument(
         "--gold",
-        required=True
+        required=True,
     )
 
     evaluate.add_argument(
         "--out",
-        required=True
+        required=True,
     )
+
+    # ----------------------------------------
+    # VIEW COMMAND
+    # ----------------------------------------
 
     view = commands.add_parser(
         "view",
-        help="Display authorized ticket information"
+        help="Display authorized ticket information",
     )
 
     view.add_argument(
         "--predictions",
-        required=True
+        required=True,
     )
 
     view.add_argument(
         "--ticket-id",
-        required=True
+        required=True,
     )
 
     view.add_argument(
@@ -82,14 +100,19 @@ def main():
             "client",
             "support",
             "functional",
-            "developer"
-        ]
+            "developer",
+        ],
     )
 
     view.add_argument("--user")
+
     view.add_argument("--assigned-to")
 
     args = parser.parse_args()
+
+    # ----------------------------------------
+    # BUILD KNOWLEDGE INDEX
+    # ----------------------------------------
 
     if args.command == "index":
 
@@ -112,7 +135,7 @@ def main():
         except (
             OSError,
             ValueError,
-            ValidationError
+            ValidationError,
         ):
 
             parser.exit(
@@ -120,16 +143,29 @@ def main():
                 message=(
                     "Index build failed. "
                     "Check the input file.\n"
-                )
+                ),
             )
+
+    # ----------------------------------------
+    # PRODUCTION PREDICTION
+    # ----------------------------------------
 
     if args.command == "predict":
 
         try:
 
+            pipeline = create_pipeline()
+
+            print(
+                "Production pipeline: "
+                + type(pipeline).__name__,
+                file=sys.stderr,
+            )
+
             statistics = predict_file(
                 input_path=args.input,
                 output_path=args.output,
+                pipeline=pipeline,
             )
 
             print(
@@ -139,7 +175,7 @@ def main():
             print(
                 json.dumps(
                     statistics,
-                    indent=2
+                    indent=2,
                 )
             )
 
@@ -150,25 +186,39 @@ def main():
             ValueError,
             ValidationError,
             KeyError,
-            TypeError
+            TypeError,
+            RuntimeError,
         ):
 
             parser.exit(
                 status=1,
                 message=(
                     "Prediction batch failed. "
-                    "Check the input, index and "
-                    "output permissions.\n"
-                )
+                    "Check the input, configuration, "
+                    "index and output permissions.\n"
+                ),
             )
+
+    # ----------------------------------------
+    # PRODUCTION EVALUATION
+    # ----------------------------------------
 
     if args.command == "evaluate":
 
         try:
 
+            pipeline = create_pipeline()
+
+            print(
+                "Production pipeline: "
+                + type(pipeline).__name__,
+                file=sys.stderr,
+            )
+
             result, diagnostics = evaluate_file(
                 gold_path=args.gold,
                 output_path=args.out,
+                pipeline=pipeline,
             )
 
             print("Evaluation completed.")
@@ -180,7 +230,10 @@ def main():
             print("\nEvaluation diagnostics:")
 
             print(
-                json.dumps(diagnostics, indent=2)
+                json.dumps(
+                    diagnostics,
+                    indent=2,
+                )
             )
 
             return
@@ -190,16 +243,22 @@ def main():
             ValueError,
             ValidationError,
             KeyError,
-            TypeError
+            TypeError,
+            RuntimeError,
         ):
 
             parser.exit(
                 status=1,
                 message=(
                     "Evaluation failed. "
-                    "Check dataset, index and output.\\n"
-                )
+                    "Check dataset, configuration, "
+                    "index and output.\n"
+                ),
             )
+
+    # ----------------------------------------
+    # AUTHORIZED PREDICTION VIEW
+    # ----------------------------------------
 
     if args.command == "view":
 
@@ -217,7 +276,7 @@ def main():
                 json.dumps(
                     result,
                     indent=2,
-                    ensure_ascii=False
+                    ensure_ascii=False,
                 )
             )
 
@@ -229,7 +288,7 @@ def main():
                 status=1,
                 message=(
                     "Ticket prediction not found.\n"
-                )
+                ),
             )
 
         except (
@@ -237,7 +296,7 @@ def main():
             ValueError,
             ValidationError,
             KeyError,
-            TypeError
+            TypeError,
         ):
 
             parser.exit(
@@ -245,17 +304,18 @@ def main():
                 message=(
                     "Unable to display prediction. "
                     "Check the input file.\n"
-                )
+                ),
             )
 
     parser.exit(
         status=1,
         message=(
             f"Command '{args.command}' "
-            "is not implemented yet.\n"
-        )
+            "is not implemented.\n"
+        ),
     )
 
 
 if __name__ == "__main__":
+
     main()
