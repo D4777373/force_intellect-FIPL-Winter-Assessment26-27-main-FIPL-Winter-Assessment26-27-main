@@ -1,0 +1,221 @@
+{
+  "summary": {
+    "total_cases": 9,
+    "baseline_correct": 4,
+    "hybrid_correct": 5,
+    "hybrid_stats": {
+      "processed": 9,
+      "baseline_retained": 8,
+      "semantic_searches": 6,
+      "llm_attempted": 4,
+      "llm_selected": 1,
+      "hybrid_answers": 1,
+      "fallback": 0
+    },
+    "verifier_stats": {
+      "attempted": 4,
+      "abstained": 3,
+      "selected": 1
+    },
+    "within_15_seconds": 9
+  },
+  "results": [
+    {
+      "ticket_id": "T-86001",
+      "description": "The remarks disappear from the right edge of the printed expense voucher.",
+      "expected_source": "MOD-FINANCE",
+      "baseline_correct": false,
+      "hybrid_correct": false,
+      "baseline_citations": [],
+      "hybrid_citations": [],
+      "hybrid_solution": {
+        "summary": "More information is required before a reliable solution can be proposed.",
+        "steps": [
+          "Provide the missing information listed in the clarity assessment."
+        ],
+        "audience": "client"
+      },
+      "hybrid_model": "final-after-llm-abstention",
+      "latency_ms": 8986.4544
+    },
+    {
+      "ticket_id": "T-86002",
+      "description": "The buying document is emailed to a vendor employee who has left the company.",
+      "expected_source": "MOD-PROCUREMENT",
+      "baseline_correct": false,
+      "hybrid_correct": false,
+      "baseline_citations": [],
+      "hybrid_citations": [],
+      "hybrid_solution": {
+        "summary": "More information is required before a reliable solution can be proposed.",
+        "steps": [
+          "Provide the missing information listed in the clarity assessment."
+        ],
+        "audience": "client"
+      },
+      "hybrid_model": "final-after-llm-abstention",
+      "latency_ms": 8379.0313
+    },
+    {
+      "ticket_id": "T-86003",
+      "description": "The name an employee prefers to use is absent from their identification badge.",
+      "expected_source": "MOD-HR_PAYROLL",
+      "baseline_correct": true,
+      "hybrid_correct": true,
+      "baseline_citations": [
+        {
+          "id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "relevance": 0.4092,
+          "quote": null
+        }
+      ],
+      "hybrid_citations": [
+        {
+          "id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "relevance": 0.4092,
+          "quote": null
+        }
+      ],
+      "hybrid_solution": {
+        "summary": "The knowledge base contains related guidance, but additional information is required before confirming that the procedure applies.",
+        "steps": [
+          "Confirm the affected operation and missing details before changing any settings.",
+          "If the documented scenario is confirmed: HR fills the agreed badge name on the employee card and previews; leave the legal name alone.",
+          "Provide: observed problem or failed action"
+        ],
+        "audience": "client"
+      },
+      "hybrid_model": "final-deterministic",
+      "latency_ms": 5.4366
+    },
+    {
+      "ticket_id": "T-86004",
+      "description": "Reusable workshop equipment was handed back but its lending record remains overdue.",
+      "expected_source": "MOD-INVENTORY",
+      "baseline_correct": false,
+      "hybrid_correct": false,
+      "baseline_citations": [],
+      "hybrid_citations": [],
+      "hybrid_solution": null,
+      "hybrid_model": "final-deterministic",
+      "latency_ms": 4.3382
+    },
+    {
+      "ticket_id": "T-86005",
+      "description": "The customer invoice printout excludes the reduction in price we granted.",
+      "expected_source": "MOD-SALES",
+      "baseline_correct": false,
+      "hybrid_correct": false,
+      "baseline_citations": [],
+      "hybrid_citations": [],
+      "hybrid_solution": {
+        "summary": "More information is required before a reliable solution can be proposed.",
+        "steps": [
+          "Provide the missing information listed in the clarity assessment."
+        ],
+        "audience": "client"
+      },
+      "hybrid_model": "final-after-llm-abstention",
+      "latency_ms": 7926.8576
+    },
+    {
+      "ticket_id": "T-86006",
+      "description": "Comparing supplier prices is misleading because their carton quantities differ.",
+      "expected_source": "MOD-PROCUREMENT",
+      "baseline_correct": false,
+      "hybrid_correct": true,
+      "baseline_citations": [],
+      "hybrid_citations": [
+        {
+          "id": "MOD-PROCUREMENT",
+          "source_type": "module_note",
+          "relevance": 0.5904,
+          "quote": null
+        }
+      ],
+      "hybrid_solution": {
+        "summary": "The knowledge base contains potentially relevant guidance. Confirm that the documented scenario applies before making changes.",
+        "steps": [
+          "Confirm whether this documented condition applies: Quote comparison mixes different pack sizes",
+          "If confirmed: show each supplier's quoted pack beside its price before the buyer compares; don't pick a winner from the smallest number alone.",
+          "Provide: action being attempted",
+          "Provide: observed problem or error message"
+        ],
+        "audience": "support"
+      },
+      "hybrid_model": "hybrid-semantic-qwen",
+      "latency_ms": 5284.5267
+    },
+    {
+      "ticket_id": "T-86007",
+      "description": "I cannot locate my published salary statement from the previous calendar year.",
+      "expected_source": "MOD-HR_PAYROLL",
+      "baseline_correct": true,
+      "hybrid_correct": true,
+      "baseline_citations": [
+        {
+          "id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "relevance": 0.3533,
+          "quote": null
+        }
+      ],
+      "hybrid_citations": [
+        {
+          "id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "relevance": 0.3533,
+          "quote": null
+        }
+      ],
+      "hybrid_solution": {
+        "summary": "The ERP module guidance describes this related support procedure: choose the right year in the employee page, then search again.",
+        "steps": [
+          "Confirm that the reported incident matches the documented scenario.",
+          "choose the right year in the employee page, then search again."
+        ],
+        "audience": "client"
+      },
+      "hybrid_model": "final-deterministic",
+      "latency_ms": 4.961
+    },
+    {
+      "ticket_id": "T-86008",
+      "description": "The scientific calibration instrument cannot synchronize its optical sensor.",
+      "expected_source": null,
+      "baseline_correct": true,
+      "hybrid_correct": true,
+      "baseline_citations": [],
+      "hybrid_citations": [],
+      "hybrid_solution": {
+        "summary": "More information is required before a reliable solution can be proposed.",
+        "steps": [
+          "Provide the missing information listed in the clarity assessment."
+        ],
+        "audience": "client"
+      },
+      "hybrid_model": "final-deterministic",
+      "latency_ms": 27.2153
+    },
+    {
+      "ticket_id": "T-86009",
+      "description": "Our mobile phone battery is swollen and will not charge.",
+      "expected_source": null,
+      "baseline_correct": true,
+      "hybrid_correct": true,
+      "baseline_citations": [],
+      "hybrid_citations": [],
+      "hybrid_solution": {
+        "summary": "More information is required before a reliable solution can be proposed.",
+        "steps": [
+          "Provide the missing information listed in the clarity assessment."
+        ],
+        "audience": "client"
+      },
+      "hybrid_model": "final-deterministic",
+      "latency_ms": 26.1297
+    }
+  ]
+}

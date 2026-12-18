@@ -1,0 +1,102 @@
+{
+  "metrics": {
+    "solvability_accuracy": 1.0,
+    "clarity_f1": 0.9231,
+    "technical_routing_f1": 1.0,
+    "citation_hit_rate": 0.8,
+    "avg_cost_usd_per_ticket": 0.0
+  },
+  "diagnostics": {
+    "clarity_confusion_matrix": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "tn": 13
+    },
+    "technical_confusion_matrix": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 16
+    },
+    "module_accuracy": 0.7,
+    "module_labels_available": 20,
+    "citation_eligible_tickets": 15,
+    "citation_hits": 12,
+    "fallback_predictions": 0,
+    "schema_valid_predictions": 20,
+    "average_latency_ms": 835.8314,
+    "median_latency_ms": 6.3553,
+    "p95_latency_ms": 8061.8414,
+    "maximum_latency_ms": 8501.2316,
+    "within_15_seconds_pct": 100.0,
+    "latency_target_met": true,
+    "tickets_with_errors": [
+      {
+        "ticket_id": "T-20001",
+        "error_categories": [
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20003",
+        "error_categories": [
+          "clarity",
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20005",
+        "error_categories": [
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20007",
+        "error_categories": [
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20008",
+        "error_categories": [
+          "citation"
+        ]
+      },
+      {
+        "ticket_id": "T-20012",
+        "error_categories": [
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20015",
+        "error_categories": [
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20017",
+        "error_categories": [
+          "module"
+        ]
+      },
+      {
+        "ticket_id": "T-20019",
+        "error_categories": [
+          "module"
+        ]
+      }
+    ],
+    "evaluation_latency_ms": 16763.9777
+  },
+  "stats": {
+    "processed": 20,
+    "baseline_retained": 20,
+    "semantic_searches": 2,
+    "llm_attempted": 2,
+    "llm_selected": 0,
+    "hybrid_answers": 0,
+    "fallback": 0
+  }
+}
