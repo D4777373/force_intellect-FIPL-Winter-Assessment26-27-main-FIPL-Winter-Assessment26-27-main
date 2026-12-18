@@ -1,0 +1,295 @@
+{
+  "v5_compact_1_5b": {
+    "status": "completed",
+    "model": "qwen2.5:1.5b",
+    "warmup": {
+      "seconds": 22.9103,
+      "usage": {
+        "input_tokens": 112,
+        "output_tokens": 17
+      }
+    },
+    "official_metrics": {
+      "solvability_accuracy": 1.0,
+      "clarity_f1": 0.0,
+      "technical_routing_f1": 1.0,
+      "citation_hit_rate": 0.4667,
+      "avg_cost_usd_per_ticket": 0.0
+    },
+    "diagnostics": {
+      "clarity_confusion_matrix": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "tn": 14
+      },
+      "technical_confusion_matrix": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 16
+      },
+      "module_accuracy": 0.75,
+      "module_labels_available": 20,
+      "citation_eligible_tickets": 15,
+      "citation_hits": 7,
+      "fallback_predictions": 0,
+      "schema_valid_predictions": 20,
+      "average_latency_ms": 1984.6515,
+      "median_latency_ms": 1970.1604,
+      "p95_latency_ms": 2140.5342,
+      "maximum_latency_ms": 2500.983,
+      "within_15_seconds_pct": 100.0,
+      "latency_target_met": true,
+      "tickets_with_errors": [
+        {
+          "ticket_id": "T-20001",
+          "error_categories": [
+            "clarity"
+          ]
+        },
+        {
+          "ticket_id": "T-20004",
+          "error_categories": [
+            "clarity"
+          ]
+        },
+        {
+          "ticket_id": "T-20005",
+          "error_categories": [
+            "clarity",
+            "module",
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20006",
+          "error_categories": [
+            "module",
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20007",
+          "error_categories": [
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20008",
+          "error_categories": [
+            "clarity",
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20009",
+          "error_categories": [
+            "module",
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20010",
+          "error_categories": [
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20012",
+          "error_categories": [
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20013",
+          "error_categories": [
+            "module"
+          ]
+        },
+        {
+          "ticket_id": "T-20014",
+          "error_categories": [
+            "module"
+          ]
+        },
+        {
+          "ticket_id": "T-20015",
+          "error_categories": [
+            "clarity",
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20016",
+          "error_categories": [
+            "clarity"
+          ]
+        }
+      ],
+      "evaluation_latency_ms": 39782.2812
+    },
+    "agent_stats": {
+      "attempted": 20,
+      "succeeded": 20,
+      "failed": 0
+    },
+    "measurements": {
+      "total_predictions": 20,
+      "actual_llm_predictions": 20,
+      "non_llm_predictions": 0,
+      "llm_usage_pct": 100.0,
+      "average_end_to_end_ms": 1987.132,
+      "p95_end_to_end_ms": 2141.7403,
+      "maximum_end_to_end_ms": 2502.3686,
+      "within_15_seconds_pct": 100.0,
+      "llm_predictions_within_15_seconds_pct": 100.0,
+      "reported_input_tokens": 2645,
+      "reported_output_tokens": 350
+    },
+    "evaluation_seconds": 39.7826
+  },
+  "v5_compact_3b": {
+    "status": "completed",
+    "model": "qwen2.5:3b",
+    "warmup": {
+      "seconds": 38.2339,
+      "usage": {
+        "input_tokens": 112,
+        "output_tokens": 17
+      }
+    },
+    "official_metrics": {
+      "solvability_accuracy": 1.0,
+      "clarity_f1": 0.25,
+      "technical_routing_f1": 1.0,
+      "citation_hit_rate": 0.4667,
+      "avg_cost_usd_per_ticket": 0.0
+    },
+    "diagnostics": {
+      "clarity_confusion_matrix": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 5,
+        "tn": 13
+      },
+      "technical_confusion_matrix": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 16
+      },
+      "module_accuracy": 0.85,
+      "module_labels_available": 20,
+      "citation_eligible_tickets": 15,
+      "citation_hits": 7,
+      "fallback_predictions": 0,
+      "schema_valid_predictions": 20,
+      "average_latency_ms": 3034.6689,
+      "median_latency_ms": 2985.1508,
+      "p95_latency_ms": 3344.3251,
+      "maximum_latency_ms": 3749.6349,
+      "within_15_seconds_pct": 100.0,
+      "latency_target_met": true,
+      "tickets_with_errors": [
+        {
+          "ticket_id": "T-20001",
+          "error_categories": [
+            "clarity"
+          ]
+        },
+        {
+          "ticket_id": "T-20004",
+          "error_categories": [
+            "clarity"
+          ]
+        },
+        {
+          "ticket_id": "T-20005",
+          "error_categories": [
+            "clarity",
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20006",
+          "error_categories": [
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20007",
+          "error_categories": [
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20008",
+          "error_categories": [
+            "clarity",
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20009",
+          "error_categories": [
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20010",
+          "error_categories": [
+            "clarity",
+            "module",
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20012",
+          "error_categories": [
+            "citation"
+          ]
+        },
+        {
+          "ticket_id": "T-20013",
+          "error_categories": [
+            "module"
+          ]
+        },
+        {
+          "ticket_id": "T-20014",
+          "error_categories": [
+            "module"
+          ]
+        },
+        {
+          "ticket_id": "T-20015",
+          "error_categories": [
+            "clarity",
+            "citation"
+          ]
+        }
+      ],
+      "evaluation_latency_ms": 60734.7633
+    },
+    "agent_stats": {
+      "attempted": 20,
+      "succeeded": 20,
+      "failed": 0
+    },
+    "measurements": {
+      "total_predictions": 20,
+      "actual_llm_predictions": 20,
+      "non_llm_predictions": 0,
+      "llm_usage_pct": 100.0,
+      "average_end_to_end_ms": 3035.729,
+      "p95_end_to_end_ms": 3345.49,
+      "maximum_end_to_end_ms": 3750.6321,
+      "within_15_seconds_pct": 100.0,
+      "llm_predictions_within_15_seconds_pct": 100.0,
+      "reported_input_tokens": 2645,
+      "reported_output_tokens": 348
+    },
+    "evaluation_seconds": 60.735
+  }
+}
