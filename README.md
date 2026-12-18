@@ -177,3 +177,167 @@ Do not add code, screenshots, notebooks or other files inside `submission/`. You
 4. **Honest reporting.** If something does not work, say so in your report. Honest engineering and clear reasoning are valued more than artificially impressive results.
 
 This assignment tests how you approach a real-world AI engineering problem. A perfect, production-ready system is not expected. We want to see whether you can break down a problem, make sensible technical decisions, build a working solution, evaluate it honestly and understand its limitations.
+
+---
+
+## Implementation Setup
+
+### System requirements
+
+- Python 3.10 (tested with Python 3.10.12)
+- Linux CPU environment supported
+- Ollama for contextual AI inference
+- Internet access for initial dependency and model downloads
+
+### Create a virtual environment
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+```
+
+### Install dependencies
+
+For the deterministic implementation:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+For the complete contextual AI implementation:
+
+```bash
+TORCH_SPEC="$(grep -i '^torch==.*+cpu' requirements-lock.txt || true)"
+
+if [ -n "$TORCH_SPEC" ]; then
+    python -m pip install "$TORCH_SPEC" \
+        --index-url https://download.pytorch.org/whl/cpu
+fi
+
+python -m pip install -r requirements-lock.txt
+python -m pip check
+```
+
+### Configure the environment
+
+```bash
+cp .env.example .env
+chmod 600 .env
+```
+
+The production application supports two pipeline modes:
+
+| Mode | Description |
+|------|-------------|
+| contextual | BM25, semantic retrieval, rank fusion and local Qwen inference |
+| deterministic | Evidence-aware retrieval without LLM inference |
+
+The configured default is contextual.
+
+### Install local AI models
+
+Install and start Ollama using its platform-specific
+installation instructions.
+
+```bash
+ollama pull qwen2.5:3b
+```
+
+Download and cache the embedding model:
+
+```bash
+python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2', device='cpu', trust_remote_code=False)"
+```
+
+The contextual pipeline uses locally cached models.
+External paid inference APIs are not required.
+
+### Build the knowledge index
+
+```bash
+python -m solution index \
+    --tickets data/tickets/past_tickets.json
+```
+
+The knowledge base contains historical tickets and supplied
+module documentation. Practice gold labels are excluded
+from knowledge indexing.
+
+### Generate predictions
+
+```bash
+python -m solution predict \
+    --input my_tickets.jsonl \
+    --output predictions.jsonl
+```
+
+### Evaluate the implementation
+
+```bash
+python -m solution evaluate \
+    --gold data/tickets/practice_tickets.json \
+    --out submission/metrics.json
+```
+
+For comparable warmed measurements, initialize the local
+LLM before evaluation.
+
+### View authorized ticket information
+
+Client view:
+
+```bash
+python -m solution view \
+    --predictions predictions.jsonl \
+    --ticket-id T-90001 \
+    --role client
+```
+
+Assigned developer view:
+
+```bash
+python -m solution view \
+    --predictions predictions.jsonl \
+    --ticket-id T-90001 \
+    --role developer \
+    --user dev_17 \
+    --assigned-to dev_17
+```
+
+Raw predictions may contain restricted technical information.
+They must be stored privately. The role-aware viewer controls
+which information is returned.
+
+The CLI simulates trusted role and assignment inputs.
+A deployed service would obtain these from authenticated
+identity and assignment systems.
+
+### Deterministic offline operation
+
+```bash
+PIPELINE_MODE=deterministic \
+python -m solution predict \
+    --input my_tickets.jsonl \
+    --output predictions.jsonl
+```
+
+The deterministic pipeline remains available when optional
+AI components cannot be initialized.
+
+### Run tests
+
+Install the full dependency environment and build the index
+before running the complete test suite:
+
+```bash
+python -m pytest tests/ -q
+```
+
+### Submission validation
+
+```bash
+python validation/validate_submission.py \
+    --submission submission/
+```
+
