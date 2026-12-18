@@ -340,4 +340,3 @@ python -m pytest tests/ -q
 python validation/validate_submission.py \
     --submission submission/
 ```
-
