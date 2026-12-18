@@ -1,0 +1,116 @@
+[
+  {
+    "model": "qwen2.5:1.5b",
+    "experiment": "compact_1",
+    "threads": 8,
+    "decision": {
+      "is_clear": true,
+      "module": "procurement"
+    },
+    "wall_clock_seconds": 11.5345,
+    "model_load_seconds": 8.655,
+    "prompt_processing_seconds": 1.3735,
+    "generation_seconds": 0.6765,
+    "input_tokens": 96,
+    "output_tokens": 18,
+    "tokens_per_second": 26.61,
+    "within_12_seconds": true,
+    "within_15_seconds": true
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "experiment": "compact_2",
+    "threads": 8,
+    "decision": {
+      "is_clear": true,
+      "module": "procurement"
+    },
+    "wall_clock_seconds": 1.5339,
+    "model_load_seconds": 0.1693,
+    "prompt_processing_seconds": 0.0378,
+    "generation_seconds": 0.6595,
+    "input_tokens": 96,
+    "output_tokens": 18,
+    "tokens_per_second": 27.29,
+    "within_12_seconds": true,
+    "within_15_seconds": true
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "experiment": "original_rag",
+    "threads": 8,
+    "decision": {
+      "is_clear": false,
+      "module": "procurement",
+      "missing_information": [
+        "affected_operation"
+      ],
+      "selected_source_id": null
+    },
+    "wall_clock_seconds": 26.5865,
+    "model_load_seconds": 13.404,
+    "prompt_processing_seconds": 8.365,
+    "generation_seconds": 1.6912,
+    "input_tokens": 579,
+    "output_tokens": 39,
+    "tokens_per_second": 23.06,
+    "within_12_seconds": false,
+    "within_15_seconds": false
+  },
+  {
+    "model": "qwen2.5:3b",
+    "experiment": "compact_1",
+    "threads": 8,
+    "decision": {
+      "is_clear": true,
+      "module": "procurement"
+    },
+    "wall_clock_seconds": 36.8293,
+    "model_load_seconds": 31.6163,
+    "prompt_processing_seconds": 2.9505,
+    "generation_seconds": 1.2847,
+    "input_tokens": 96,
+    "output_tokens": 18,
+    "tokens_per_second": 14.01,
+    "within_12_seconds": false,
+    "within_15_seconds": false
+  },
+  {
+    "model": "qwen2.5:3b",
+    "experiment": "compact_2",
+    "threads": 8,
+    "decision": {
+      "is_clear": true,
+      "module": "procurement"
+    },
+    "wall_clock_seconds": 2.3021,
+    "model_load_seconds": 0.1792,
+    "prompt_processing_seconds": 0.0657,
+    "generation_seconds": 1.296,
+    "input_tokens": 96,
+    "output_tokens": 18,
+    "tokens_per_second": 13.89,
+    "within_12_seconds": true,
+    "within_15_seconds": true
+  },
+  {
+    "model": "qwen2.5:3b",
+    "experiment": "original_rag",
+    "threads": 8,
+    "decision": {
+      "is_clear": false,
+      "module": "procurement",
+      "missing_information": [],
+      "selected_source_id": null
+    },
+    "wall_clock_seconds": 29.4039,
+    "model_load_seconds": 9.5473,
+    "prompt_processing_seconds": 16.4058,
+    "generation_seconds": 2.1661,
+    "input_tokens": 579,
+    "output_tokens": 32,
+    "tokens_per_second": 14.77,
+    "within_12_seconds": false,
+    "within_15_seconds": false
+  }
+]

@@ -1,0 +1,2629 @@
+{
+  "summary": {
+    "total_tickets": 20,
+    "clarity_errors": 9,
+    "citation_errors": 8,
+    "citation_failure_stages": {
+      "evidence_filtering": 1,
+      "clarification_gate": 5,
+      "answer_selection": 2
+    }
+  },
+  "reports": [
+    {
+      "ticket_id": "T-20001",
+      "subject": "bank upload again",
+      "description": "FIN-BANK-014 on the bank file. Stops right at the top, no sample with me.",
+      "attachments_text": null,
+      "gold_clear": false,
+      "predicted_clear": true,
+      "clarity_wrong": true,
+      "missing_information": [],
+      "gold_module": "finance",
+      "predicted_module": "finance",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "T-10029"
+      ],
+      "actual_citations": [
+        "T-10029"
+      ],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10029",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.2381,
+          "is_technical": false,
+          "matched_tokens": [
+            "bank",
+            "fin-bank-014",
+            "upload"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "exact_error_code",
+            "exact_code": true,
+            "conflicting_codes": false,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.3722
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10047",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0944,
+          "is_technical": false,
+          "matched_tokens": [
+            "upload"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.1277
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "module": "hr_payroll",
+          "score": 0.0925,
+          "is_technical": false,
+          "matched_tokens": [
+            "again",
+            "bank",
+            "file",
+            "no",
+            "right"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 4,
+            "weighted_coverage": 0.3906
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10049",
+          "source_type": "ticket",
+          "module": "procurement",
+          "score": 0.0726,
+          "is_technical": true,
+          "matched_tokens": [
+            "stops"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.1476
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10021",
+          "source_type": "ticket",
+          "module": "hr_payroll",
+          "score": 0.0678,
+          "is_technical": false,
+          "matched_tokens": [
+            "bank"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0969
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-HR_PAYROLL",
+        "T-10029"
+      ],
+      "routed_source_ids": [
+        "MOD-HR_PAYROLL",
+        "T-10029"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.3667
+    },
+    {
+      "ticket_id": "T-20002",
+      "subject": "Part number shortened",
+      "description": "Label says 000483 but upload shows 483 and refuses it. INV-SER-014.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": true,
+      "clarity_wrong": false,
+      "missing_information": [],
+      "gold_module": "inventory",
+      "predicted_module": "inventory",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "T-10038"
+      ],
+      "actual_citations": [
+        "T-10038"
+      ],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10038",
+          "source_type": "ticket",
+          "module": "inventory",
+          "score": 0.2315,
+          "is_technical": false,
+          "matched_tokens": [
+            "but",
+            "inv-ser-014",
+            "label",
+            "shows"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "exact_error_code",
+            "exact_code": true,
+            "conflicting_codes": false,
+            "meaningful_matches": 4,
+            "weighted_coverage": 0.3604
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10051",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.1235,
+          "is_technical": false,
+          "matched_tokens": [
+            "but",
+            "says",
+            "shows"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.2123
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10004",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.1136,
+          "is_technical": true,
+          "matched_tokens": [
+            "number",
+            "shows"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1679
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10047",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.1,
+          "is_technical": false,
+          "matched_tokens": [
+            "upload"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.1144
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10029",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.0986,
+          "is_technical": false,
+          "matched_tokens": [
+            "upload"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.1144
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "T-10038"
+      ],
+      "routed_source_ids": [
+        "T-10038"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.3621
+    },
+    {
+      "ticket_id": "T-20003",
+      "subject": "Two numbers for one click",
+      "description": "One click gives two order numbers after a slow save on 9.2.6. Browser sent it once.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": false,
+      "clarity_wrong": true,
+      "missing_information": [
+        "observed problem or error message"
+      ],
+      "gold_module": "sales",
+      "predicted_module": "other",
+      "visibility": "technical_restricted",
+      "requires_technical_team": true,
+      "expected_citations": [
+        "T-10043"
+      ],
+      "actual_citations": [
+        "T-10043"
+      ],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10043",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.4041,
+          "is_technical": true,
+          "matched_tokens": [
+            "2",
+            "6",
+            "9",
+            "browser",
+            "one",
+            "order",
+            "sent",
+            "two"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 8,
+            "weighted_coverage": 0.6529
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10034",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.1498,
+          "is_technical": true,
+          "matched_tokens": [
+            "2",
+            "6",
+            "9"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.2662
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10035",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0625,
+          "is_technical": false,
+          "matched_tokens": [
+            "numbers"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0887
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10022",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.0611,
+          "is_technical": false,
+          "matched_tokens": [
+            "numbers"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0887
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10039",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0609,
+          "is_technical": true,
+          "matched_tokens": [
+            "after",
+            "one"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1063
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "T-10034",
+        "T-10043"
+      ],
+      "routed_source_ids": [
+        "T-10034",
+        "T-10043"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.2
+    },
+    {
+      "ticket_id": "T-20004",
+      "subject": "Days look doubled",
+      "description": "HR-ATT-206 after trying the upload again. Days look twice as high; I don't have the clock file or pay status.",
+      "attachments_text": null,
+      "gold_clear": false,
+      "predicted_clear": true,
+      "clarity_wrong": true,
+      "missing_information": [],
+      "gold_module": "hr_payroll",
+      "predicted_module": "hr_payroll",
+      "visibility": "technical_restricted",
+      "requires_technical_team": true,
+      "expected_citations": [
+        "T-10053"
+      ],
+      "actual_citations": [
+        "T-10053"
+      ],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10053",
+          "source_type": "ticket",
+          "module": "hr_payroll",
+          "score": 0.251,
+          "is_technical": true,
+          "matched_tokens": [
+            "after",
+            "clock",
+            "days",
+            "doubled",
+            "hr-att-206",
+            "pay",
+            "twice"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "exact_error_code",
+            "exact_code": true,
+            "conflicting_codes": false,
+            "meaningful_matches": 7,
+            "weighted_coverage": 0.4579
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "module": "hr_payroll",
+          "score": 0.0645,
+          "is_technical": false,
+          "matched_tokens": [
+            "after",
+            "again",
+            "days",
+            "don",
+            "file",
+            "pay",
+            "t"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 7,
+            "weighted_coverage": 0.3702
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10047",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0544,
+          "is_technical": false,
+          "matched_tokens": [
+            "upload"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0667
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10029",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.0536,
+          "is_technical": false,
+          "matched_tokens": [
+            "upload"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0667
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10012",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0504,
+          "is_technical": false,
+          "matched_tokens": [
+            "look"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0771
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-HR_PAYROLL",
+        "T-10053"
+      ],
+      "routed_source_ids": [
+        "MOD-HR_PAYROLL",
+        "T-10053"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.3757
+    },
+    {
+      "ticket_id": "T-20005",
+      "subject": "Supplier file refuses parts",
+      "description": "Their product numbers won't go into our buying upload. Don't have an example or our matching number yet.",
+      "attachments_text": null,
+      "gold_clear": false,
+      "predicted_clear": true,
+      "clarity_wrong": true,
+      "missing_information": [],
+      "gold_module": "procurement",
+      "predicted_module": "procurement",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "T-10047"
+      ],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "MOD-PROCUREMENT",
+          "source_type": "module_note",
+          "module": "procurement",
+          "score": 0.1049,
+          "is_technical": false,
+          "matched_tokens": [
+            "buying",
+            "don",
+            "file",
+            "go",
+            "number",
+            "refuses",
+            "supplier",
+            "t"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 8,
+            "weighted_coverage": 0.511
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10027",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0879,
+          "is_technical": false,
+          "matched_tokens": [
+            "have",
+            "yet"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1427
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10047",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0594,
+          "is_technical": false,
+          "matched_tokens": [
+            "upload"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0695
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10029",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.0586,
+          "is_technical": false,
+          "matched_tokens": [
+            "upload"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0695
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-PROCUREMENT"
+      ],
+      "routed_source_ids": [
+        "MOD-PROCUREMENT"
+      ],
+      "citation_wrong": true,
+      "confidence": 0.1,
+      "citation_failure_stage": "evidence_filtering"
+    },
+    {
+      "ticket_id": "T-20006",
+      "subject": "Need to see voided payments",
+      "description": "Cash book shows paid items but we also need the ones we cancelled. How do we include those for review?",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": false,
+      "clarity_wrong": true,
+      "missing_information": [
+        "observed problem or failed action"
+      ],
+      "gold_module": "finance",
+      "predicted_module": "finance",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "MOD-FINANCE"
+      ],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10030",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.1388,
+          "is_technical": false,
+          "matched_tokens": [
+            "book",
+            "but",
+            "cash",
+            "items",
+            "shows"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 5,
+            "weighted_coverage": 0.2836
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-FINANCE",
+          "source_type": "module_note",
+          "module": "finance",
+          "score": 0.096,
+          "is_technical": false,
+          "matched_tokens": [
+            "also",
+            "book",
+            "cancelled",
+            "cash",
+            "do",
+            "need",
+            "paid",
+            "payments",
+            "review"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 8,
+            "weighted_coverage": 0.5774
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10059",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0874,
+          "is_technical": false,
+          "matched_tokens": [
+            "ones",
+            "see"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1467
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10032",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0809,
+          "is_technical": true,
+          "matched_tokens": [
+            "book",
+            "but",
+            "cash"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.1504
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10006",
+          "source_type": "ticket",
+          "module": "inventory",
+          "score": 0.0513,
+          "is_technical": false,
+          "matched_tokens": [
+            "but",
+            "cancelled"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.0992
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-FINANCE",
+        "T-10030"
+      ],
+      "routed_source_ids": [
+        "MOD-FINANCE",
+        "T-10030"
+      ],
+      "citation_wrong": true,
+      "confidence": 0.15,
+      "citation_failure_stage": "clarification_gate"
+    },
+    {
+      "ticket_id": "T-20007",
+      "subject": "Old dated batch",
+      "description": "These goods are beyond their use-by day. Can support move that day forward so we can send them?",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": false,
+      "clarity_wrong": true,
+      "missing_information": [
+        "observed problem or error message"
+      ],
+      "gold_module": "inventory",
+      "predicted_module": "other",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "MOD-INVENTORY"
+      ],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10016",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.1246,
+          "is_technical": false,
+          "matched_tokens": [
+            "goods",
+            "send"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1821
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10051",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.1098,
+          "is_technical": false,
+          "matched_tokens": [
+            "move",
+            "old"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1627
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-INVENTORY",
+          "source_type": "module_note",
+          "module": "inventory",
+          "score": 0.1097,
+          "is_technical": false,
+          "matched_tokens": [
+            "batch",
+            "can",
+            "day",
+            "goods",
+            "old",
+            "so",
+            "support",
+            "use-by"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 7,
+            "weighted_coverage": 0.6231
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10026",
+          "source_type": "ticket",
+          "module": "other",
+          "score": 0.1,
+          "is_technical": false,
+          "matched_tokens": [
+            "move",
+            "old"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1627
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10014",
+          "source_type": "ticket",
+          "module": "inventory",
+          "score": 0.0856,
+          "is_technical": false,
+          "matched_tokens": [
+            "can",
+            "goods"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1447
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-INVENTORY"
+      ],
+      "routed_source_ids": [
+        "MOD-INVENTORY"
+      ],
+      "citation_wrong": true,
+      "confidence": 0.15,
+      "citation_failure_stage": "clarification_gate"
+    },
+    {
+      "ticket_id": "T-20008",
+      "subject": "Rate still old",
+      "description": "Agreed amount isn't coming on the order. Maybe dates? I don't know which customer list is in use.",
+      "attachments_text": null,
+      "gold_clear": false,
+      "predicted_clear": false,
+      "clarity_wrong": false,
+      "missing_information": [
+        "observed problem or failed action"
+      ],
+      "gold_module": "sales",
+      "predicted_module": "sales",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "MOD-SALES"
+      ],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "MOD-SALES",
+          "source_type": "module_note",
+          "module": "sales",
+          "score": 0.141,
+          "is_technical": false,
+          "matched_tokens": [
+            "agreed",
+            "amount",
+            "customer",
+            "dates",
+            "don",
+            "list",
+            "order",
+            "rate",
+            "t",
+            "use",
+            "which"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 11,
+            "weighted_coverage": 0.7343
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10019",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0778,
+          "is_technical": false,
+          "matched_tokens": [
+            "old",
+            "order",
+            "still"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.0832
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-PROCUREMENT",
+          "source_type": "module_note",
+          "module": "procurement",
+          "score": 0.0707,
+          "is_technical": false,
+          "matched_tokens": [
+            "agreed",
+            "amount",
+            "don",
+            "order",
+            "still",
+            "t"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 5,
+            "weighted_coverage": 0.2966
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "module": "hr_payroll",
+          "score": 0.0501,
+          "is_technical": false,
+          "matched_tokens": [
+            "agreed",
+            "dates",
+            "don",
+            "know",
+            "old",
+            "still",
+            "t"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 6,
+            "weighted_coverage": 0.386
+          },
+          "safe_public_solution_available": false
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-HR_PAYROLL",
+        "MOD-PROCUREMENT",
+        "MOD-SALES"
+      ],
+      "routed_source_ids": [
+        "MOD-HR_PAYROLL",
+        "MOD-PROCUREMENT",
+        "MOD-SALES"
+      ],
+      "citation_wrong": true,
+      "confidence": 0.15,
+      "citation_failure_stage": "clarification_gate"
+    },
+    {
+      "ticket_id": "T-20009",
+      "subject": "Do not accept the surplus",
+      "description": "PRC-GR-055 for 46 received against 40 ordered. Buyer wants six sent away, no change to the agreed order.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": true,
+      "clarity_wrong": false,
+      "missing_information": [],
+      "gold_module": "procurement",
+      "predicted_module": "procurement",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "MOD-PROCUREMENT"
+      ],
+      "actual_citations": [
+        "T-10009"
+      ],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10009",
+          "source_type": "ticket",
+          "module": "procurement",
+          "score": 0.169,
+          "is_technical": false,
+          "matched_tokens": [
+            "against",
+            "buyer",
+            "order",
+            "prc-gr-055",
+            "received"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "exact_error_code",
+            "exact_code": true,
+            "conflicting_codes": false,
+            "meaningful_matches": 5,
+            "weighted_coverage": 0.3293
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-PROCUREMENT",
+          "source_type": "module_note",
+          "module": "procurement",
+          "score": 0.0823,
+          "is_technical": false,
+          "matched_tokens": [
+            "against",
+            "agreed",
+            "buyer",
+            "change",
+            "no",
+            "not",
+            "order",
+            "sent"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 6,
+            "weighted_coverage": 0.3581
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10056",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0731,
+          "is_technical": false,
+          "matched_tokens": [
+            "40",
+            "not",
+            "order"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1077
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10006",
+          "source_type": "ticket",
+          "module": "inventory",
+          "score": 0.0683,
+          "is_technical": false,
+          "matched_tokens": [
+            "40",
+            "order"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1077
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10048",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0641,
+          "is_technical": false,
+          "matched_tokens": [
+            "buyer",
+            "order"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1003
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-PROCUREMENT",
+        "T-10009"
+      ],
+      "routed_source_ids": [
+        "MOD-PROCUREMENT",
+        "T-10009"
+      ],
+      "citation_wrong": true,
+      "confidence": 0.3183,
+      "citation_failure_stage": "answer_selection"
+    },
+    {
+      "ticket_id": "T-20010",
+      "subject": "Older slip not listed",
+      "description": "Last December's slip was published, but the employee page is searching this year. How to find it?",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": false,
+      "clarity_wrong": true,
+      "missing_information": [
+        "observed problem or failed action"
+      ],
+      "gold_module": "hr_payroll",
+      "predicted_module": "hr_payroll",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "MOD-HR_PAYROLL"
+      ],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "module": "hr_payroll",
+          "score": 0.1392,
+          "is_technical": false,
+          "matched_tokens": [
+            "but",
+            "employee",
+            "find",
+            "not",
+            "page",
+            "published",
+            "s",
+            "slip",
+            "year"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 8,
+            "weighted_coverage": 0.6242
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10028",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0765,
+          "is_technical": false,
+          "matched_tokens": [
+            "s",
+            "year"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1296
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10052",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0714,
+          "is_technical": false,
+          "matched_tokens": [
+            "but",
+            "slip"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1234
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-HR_PAYROLL"
+      ],
+      "routed_source_ids": [
+        "MOD-HR_PAYROLL"
+      ],
+      "citation_wrong": true,
+      "confidence": 0.15,
+      "citation_failure_stage": "clarification_gate"
+    },
+    {
+      "ticket_id": "T-20011",
+      "subject": "Download and review",
+      "description": "FIN-PRINT-620 since the update: screen rows are there, PDF empty. We also need voided payments visible in the cash book.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": true,
+      "clarity_wrong": false,
+      "missing_information": [],
+      "gold_module": "finance",
+      "predicted_module": "finance",
+      "visibility": "technical_restricted",
+      "requires_technical_team": true,
+      "expected_citations": [
+        "MOD-FINANCE",
+        "T-10032"
+      ],
+      "actual_citations": [
+        "T-10032"
+      ],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10032",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.3413,
+          "is_technical": true,
+          "matched_tokens": [
+            "book",
+            "cash",
+            "empty",
+            "fin-print-620",
+            "pdf",
+            "rows",
+            "screen",
+            "since",
+            "update"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "exact_error_code",
+            "exact_code": true,
+            "conflicting_codes": false,
+            "meaningful_matches": 9,
+            "weighted_coverage": 0.6354
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10049",
+          "source_type": "ticket",
+          "module": "procurement",
+          "score": 0.0931,
+          "is_technical": true,
+          "matched_tokens": [
+            "pdf",
+            "screen",
+            "update"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.1802
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10054",
+          "source_type": "ticket",
+          "module": "hr_payroll",
+          "score": 0.0927,
+          "is_technical": false,
+          "matched_tokens": [
+            "download",
+            "need"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0782
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10017",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0782,
+          "is_technical": false,
+          "matched_tokens": [
+            "need",
+            "since"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0701
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10058",
+          "source_type": "ticket",
+          "module": "other",
+          "score": 0.0764,
+          "is_technical": true,
+          "matched_tokens": [
+            "download",
+            "update"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1423
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "T-10032"
+      ],
+      "routed_source_ids": [
+        "T-10032"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.4389
+    },
+    {
+      "ticket_id": "T-20012",
+      "subject": "Count list and box sizes",
+      "description": "Count screen is blank until we choose the store and day. Then upload preview counts each box as one piece, though item box sizes are already saved.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": true,
+      "clarity_wrong": false,
+      "missing_information": [],
+      "gold_module": "inventory",
+      "predicted_module": "other",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "MOD-INVENTORY",
+        "T-10035"
+      ],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "MOD-INVENTORY",
+          "source_type": "module_note",
+          "module": "inventory",
+          "score": 0.0813,
+          "is_technical": false,
+          "matched_tokens": [
+            "choose",
+            "count",
+            "counts",
+            "day",
+            "item",
+            "one",
+            "preview",
+            "screen",
+            "store",
+            "then"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 10,
+            "weighted_coverage": 0.4842
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10032",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0542,
+          "is_technical": true,
+          "matched_tokens": [
+            "blank",
+            "screen"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.095
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-INVENTORY"
+      ],
+      "routed_source_ids": [
+        "MOD-INVENTORY"
+      ],
+      "citation_wrong": true,
+      "confidence": 0.1,
+      "citation_failure_stage": "answer_selection"
+    },
+    {
+      "ticket_id": "T-20013",
+      "subject": "Customer print choices",
+      "description": "One client's bill is in the wrong language and hides the discount. Amounts are right; we want both print choices corrected.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": true,
+      "clarity_wrong": false,
+      "missing_information": [],
+      "gold_module": "sales",
+      "predicted_module": "sales",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "MOD-SALES",
+        "T-10042"
+      ],
+      "actual_citations": [
+        "T-10042"
+      ],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10042",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.3182,
+          "is_technical": false,
+          "matched_tokens": [
+            "amounts",
+            "bill",
+            "customer",
+            "language",
+            "one",
+            "print",
+            "s",
+            "wrong"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 7,
+            "weighted_coverage": 0.4854
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-SALES",
+          "source_type": "module_note",
+          "module": "sales",
+          "score": 0.1217,
+          "is_technical": false,
+          "matched_tokens": [
+            "bill",
+            "choices",
+            "client",
+            "customer",
+            "discount",
+            "hides",
+            "one",
+            "print",
+            "s"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 9,
+            "weighted_coverage": 0.6807
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10033",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.1029,
+          "is_technical": false,
+          "matched_tokens": [
+            "amounts",
+            "right",
+            "wrong"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1443
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10007",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0653,
+          "is_technical": false,
+          "matched_tokens": [
+            "right",
+            "wrong"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0598
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10050",
+          "source_type": "ticket",
+          "module": "hr_payroll",
+          "score": 0.0653,
+          "is_technical": false,
+          "matched_tokens": [
+            "right",
+            "wrong"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0598
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-SALES",
+        "T-10042"
+      ],
+      "routed_source_ids": [
+        "MOD-SALES",
+        "T-10042"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.4227
+    },
+    {
+      "ticket_id": "T-20014",
+      "subject": "Order PDF and recipient",
+      "description": "PRC-PDF-116 after the update; later lines are missing. Order emails also reach the supplier employee who left; buyer has the new email.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": true,
+      "clarity_wrong": false,
+      "missing_information": [],
+      "gold_module": "procurement",
+      "predicted_module": "procurement",
+      "visibility": "technical_restricted",
+      "requires_technical_team": true,
+      "expected_citations": [
+        "MOD-PROCUREMENT",
+        "T-10049"
+      ],
+      "actual_citations": [
+        "T-10049"
+      ],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10049",
+          "source_type": "ticket",
+          "module": "procurement",
+          "score": 0.2175,
+          "is_technical": true,
+          "matched_tokens": [
+            "after",
+            "has",
+            "lines",
+            "order",
+            "pdf",
+            "prc-pdf-116",
+            "update"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "exact_error_code",
+            "exact_code": true,
+            "conflicting_codes": false,
+            "meaningful_matches": 7,
+            "weighted_coverage": 0.3779
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-PROCUREMENT",
+          "source_type": "module_note",
+          "module": "procurement",
+          "score": 0.1001,
+          "is_technical": false,
+          "matched_tokens": [
+            "buyer",
+            "email",
+            "has",
+            "new",
+            "order",
+            "supplier",
+            "update"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 7,
+            "weighted_coverage": 0.3672
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10032",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0831,
+          "is_technical": true,
+          "matched_tokens": [
+            "has",
+            "pdf",
+            "update"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.1482
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10019",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0822,
+          "is_technical": false,
+          "matched_tokens": [
+            "has",
+            "order",
+            "supplier"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.1303
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "module": "hr_payroll",
+          "score": 0.0776,
+          "is_technical": false,
+          "matched_tokens": [
+            "after",
+            "employee",
+            "has",
+            "new",
+            "pdf",
+            "reach",
+            "who"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 7,
+            "weighted_coverage": 0.3832
+          },
+          "safe_public_solution_available": false
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-HR_PAYROLL",
+        "MOD-PROCUREMENT",
+        "T-10049"
+      ],
+      "routed_source_ids": [
+        "MOD-HR_PAYROLL",
+        "MOD-PROCUREMENT",
+        "T-10049"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.3523
+    },
+    {
+      "ticket_id": "T-20015",
+      "subject": "Leave and bank day",
+      "description": "Time sheet still says absent after leave was approved. Bank preview has no day for payment either. Don't have the run statuses here.",
+      "attachments_text": null,
+      "gold_clear": false,
+      "predicted_clear": false,
+      "clarity_wrong": false,
+      "missing_information": [
+        "observed problem or error message"
+      ],
+      "gold_module": "hr_payroll",
+      "predicted_module": "other",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [
+        "MOD-HR_PAYROLL",
+        "T-10050"
+      ],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "module": "hr_payroll",
+          "score": 0.124,
+          "is_technical": false,
+          "matched_tokens": [
+            "after",
+            "approved",
+            "bank",
+            "day",
+            "don",
+            "either",
+            "has",
+            "leave",
+            "no",
+            "payment",
+            "preview",
+            "run",
+            "sheet",
+            "still",
+            "t"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 13,
+            "weighted_coverage": 0.7676
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10037",
+          "source_type": "ticket",
+          "module": "inventory",
+          "score": 0.0828,
+          "is_technical": false,
+          "matched_tokens": [
+            "approved",
+            "says",
+            "still"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1178
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10055",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0788,
+          "is_technical": false,
+          "matched_tokens": [
+            "after",
+            "says",
+            "time"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.1631
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10021",
+          "source_type": "ticket",
+          "module": "hr_payroll",
+          "score": 0.0702,
+          "is_technical": false,
+          "matched_tokens": [
+            "bank",
+            "payment"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1123
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10015",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0681,
+          "is_technical": true,
+          "matched_tokens": [
+            "after",
+            "run",
+            "still"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.0963
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-HR_PAYROLL"
+      ],
+      "routed_source_ids": [
+        "MOD-HR_PAYROLL"
+      ],
+      "citation_wrong": true,
+      "confidence": 0.15,
+      "citation_failure_stage": "clarification_gate"
+    },
+    {
+      "ticket_id": "T-20016",
+      "subject": "Workshop needed",
+      "description": "We want a workshop quote for staff, still deciding the topic and number of people. Can someone give a price?",
+      "attachments_text": null,
+      "gold_clear": false,
+      "predicted_clear": true,
+      "clarity_wrong": true,
+      "missing_information": [],
+      "gold_module": "other",
+      "predicted_module": "other",
+      "visibility": "manual",
+      "requires_technical_team": false,
+      "expected_citations": [],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10025",
+          "source_type": "ticket",
+          "module": "other",
+          "score": 0.1642,
+          "is_technical": false,
+          "matched_tokens": [
+            "can",
+            "people",
+            "staff"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.2518
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-PROCUREMENT",
+          "source_type": "module_note",
+          "module": "procurement",
+          "score": 0.0946,
+          "is_technical": false,
+          "matched_tokens": [
+            "can",
+            "needed",
+            "number",
+            "price",
+            "quote",
+            "someone",
+            "still"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 6,
+            "weighted_coverage": 0.5633
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "MOD-SALES",
+          "source_type": "module_note",
+          "module": "sales",
+          "score": 0.0809,
+          "is_technical": false,
+          "matched_tokens": [
+            "can",
+            "deciding",
+            "number",
+            "price",
+            "quote"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 5,
+            "weighted_coverage": 0.4686
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10004",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0583,
+          "is_technical": true,
+          "matched_tokens": [
+            "number"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0801
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10028",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.0567,
+          "is_technical": false,
+          "matched_tokens": [
+            "price"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0947
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-PROCUREMENT",
+        "MOD-SALES",
+        "T-10025"
+      ],
+      "routed_source_ids": [],
+      "citation_wrong": false,
+      "confidence": 0.0
+    },
+    {
+      "ticket_id": "T-20017",
+      "subject": "Add birthday offers",
+      "description": "Build a new birthday coupon feature for our customers. We have never had coupons here.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": true,
+      "clarity_wrong": false,
+      "missing_information": [],
+      "gold_module": "sales",
+      "predicted_module": "other",
+      "visibility": "manual",
+      "requires_technical_team": false,
+      "expected_citations": [],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10008",
+          "source_type": "ticket",
+          "module": null,
+          "score": 0.158,
+          "is_technical": false,
+          "matched_tokens": [
+            "build",
+            "new"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.2032
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10027",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.073,
+          "is_technical": false,
+          "matched_tokens": [
+            "have"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.1061
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-FINANCE",
+          "source_type": "module_note",
+          "module": "finance",
+          "score": 0.0548,
+          "is_technical": false,
+          "matched_tokens": [
+            "customers",
+            "have",
+            "never",
+            "new"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 4,
+            "weighted_coverage": 0.4091
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "MOD-SALES",
+          "source_type": "module_note",
+          "module": "sales",
+          "score": 0.0504,
+          "is_technical": false,
+          "matched_tokens": [
+            "add",
+            "never",
+            "new",
+            "offers"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 4,
+            "weighted_coverage": 0.4582
+          },
+          "safe_public_solution_available": false
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-FINANCE",
+        "MOD-SALES"
+      ],
+      "routed_source_ids": [],
+      "citation_wrong": false,
+      "confidence": 0.0
+    },
+    {
+      "ticket_id": "T-20018",
+      "subject": "Statement leaves out a bill",
+      "description": "FIN-STMT-733: customer statement misses one posted bill. Same customer and period, not a draft; all statuses selected.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": true,
+      "clarity_wrong": false,
+      "missing_information": [],
+      "gold_module": "finance",
+      "predicted_module": "finance",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10042",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.1173,
+          "is_technical": false,
+          "matched_tokens": [
+            "bill",
+            "customer",
+            "one"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.1974
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10046",
+          "source_type": "ticket",
+          "module": "procurement",
+          "score": 0.0961,
+          "is_technical": false,
+          "matched_tokens": [
+            "draft",
+            "posted"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.165
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-SALES",
+          "source_type": "module_note",
+          "module": "sales",
+          "score": 0.0898,
+          "is_technical": false,
+          "matched_tokens": [
+            "bill",
+            "customer",
+            "draft",
+            "not",
+            "one",
+            "same"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 5,
+            "weighted_coverage": 0.3535
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "MOD-FINANCE",
+          "source_type": "module_note",
+          "module": "finance",
+          "score": 0.0671,
+          "is_technical": false,
+          "matched_tokens": [
+            "bill",
+            "draft",
+            "misses",
+            "not",
+            "out",
+            "same"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 5,
+            "weighted_coverage": 0.3827
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10031",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0655,
+          "is_technical": false,
+          "matched_tokens": [
+            "bill",
+            "not"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "conflicting_error_codes",
+            "exact_code": false,
+            "conflicting_codes": true,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.0616
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-FINANCE",
+        "MOD-SALES"
+      ],
+      "routed_source_ids": [
+        "MOD-FINANCE",
+        "MOD-SALES"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.1
+    },
+    {
+      "ticket_id": "T-20019",
+      "subject": "Shelves disagree",
+      "description": "Store total is 63 but its shelf totals add to 59. No holds or transfers; receipt totals agree with 63.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": false,
+      "clarity_wrong": true,
+      "missing_information": [
+        "action being attempted",
+        "observed problem or error message"
+      ],
+      "gold_module": "inventory",
+      "predicted_module": "other",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10006",
+          "source_type": "ticket",
+          "module": "inventory",
+          "score": 0.1385,
+          "is_technical": false,
+          "matched_tokens": [
+            "but",
+            "holds",
+            "shelf"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 3,
+            "weighted_coverage": 0.2451
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10046",
+          "source_type": "ticket",
+          "module": "procurement",
+          "score": 0.1197,
+          "is_technical": false,
+          "matched_tokens": [
+            "holds",
+            "receipt"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1805
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-INVENTORY",
+          "source_type": "module_note",
+          "module": "inventory",
+          "score": 0.073,
+          "is_technical": false,
+          "matched_tokens": [
+            "receipt",
+            "shelf",
+            "store",
+            "total",
+            "totals"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 5,
+            "weighted_coverage": 0.4636
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10022",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.0683,
+          "is_technical": false,
+          "matched_tokens": [
+            "total"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.1026
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10033",
+          "source_type": "ticket",
+          "module": "finance",
+          "score": 0.0678,
+          "is_technical": false,
+          "matched_tokens": [
+            "but",
+            "totals"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1178
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-INVENTORY"
+      ],
+      "routed_source_ids": [
+        "MOD-INVENTORY"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.15
+    },
+    {
+      "ticket_id": "T-20020",
+      "subject": "Half day lost",
+      "description": "Cancelled half-day leave reduces the balance by another half day. No attendance or pay run yet.",
+      "attachments_text": null,
+      "gold_clear": true,
+      "predicted_clear": true,
+      "clarity_wrong": false,
+      "missing_information": [],
+      "gold_module": "hr_payroll",
+      "predicted_module": "hr_payroll",
+      "visibility": "direct",
+      "requires_technical_team": false,
+      "expected_citations": [],
+      "actual_citations": [],
+      "retrieved_sources": [
+        {
+          "source_id": "T-10050",
+          "source_type": "ticket",
+          "module": "hr_payroll",
+          "score": 0.1086,
+          "is_technical": false,
+          "matched_tokens": [
+            "attendance",
+            "leave"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1743
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10027",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.1049,
+          "is_technical": false,
+          "matched_tokens": [
+            "no",
+            "yet"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 1,
+            "weighted_coverage": 0.1107
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "MOD-HR_PAYROLL",
+          "source_type": "module_note",
+          "module": "hr_payroll",
+          "score": 0.087,
+          "is_technical": false,
+          "matched_tokens": [
+            "another",
+            "day",
+            "leave",
+            "no",
+            "pay",
+            "run"
+          ],
+          "assessment": {
+            "accepted": true,
+            "reason": "informative_term_agreement",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 5,
+            "weighted_coverage": 0.3885
+          },
+          "safe_public_solution_available": false
+        },
+        {
+          "source_id": "T-10053",
+          "source_type": "ticket",
+          "module": "hr_payroll",
+          "score": 0.0833,
+          "is_technical": true,
+          "matched_tokens": [
+            "attendance",
+            "pay"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1636
+          },
+          "safe_public_solution_available": true
+        },
+        {
+          "source_id": "T-10015",
+          "source_type": "ticket",
+          "module": "sales",
+          "score": 0.0746,
+          "is_technical": true,
+          "matched_tokens": [
+            "another",
+            "run"
+          ],
+          "assessment": {
+            "accepted": false,
+            "reason": "insufficient_evidence",
+            "exact_code": false,
+            "conflicting_codes": false,
+            "meaningful_matches": 2,
+            "weighted_coverage": 0.1464
+          },
+          "safe_public_solution_available": true
+        }
+      ],
+      "accepted_source_ids": [
+        "MOD-HR_PAYROLL"
+      ],
+      "routed_source_ids": [
+        "MOD-HR_PAYROLL"
+      ],
+      "citation_wrong": false,
+      "confidence": 0.1
+    }
+  ]
+}
